@@ -209,40 +209,40 @@
       ]
     },
     "optimization": {
-      "seoTitle": "Automatización inteligente de procesos con IA | NDXai",
-      "seoDescription": "Automatiza facturas, pedidos y tareas administrativas con IA: extracción de datos de documentos, clasificación e integración con tu ERP.",
-      "h1": "Automatización inteligente de procesos con IA",
+      "seoTitle": "Optimización energética con IA para industria | NDXai",
+      "seoDescription": "Reduce la factura eléctrica en climatización (HVAC) y procesos industriales con IA y control predictivo (MPC) según tarifas horarias y meteo.",
+      "h1": "Optimización energética con IA para industria y climatización",
       "problems": [
-        "Horas dedicadas a introducir a mano datos de facturas, albaranes o pedidos.",
-        "Errores de transcripción que se detectan tarde.",
-        "Procesos que dependen de una sola persona que sabe cómo se hacen.",
-        "Tiempos de respuesta largos porque el trabajo se acumula en colas."
+        "Factura eléctrica elevada por concentrar consumos en horas punta (P1/P2) con tarifas multiperiodo.",
+        "Penalizaciones por picos de potencia al arrancar equipos térmicos o climatizadoras a la vez.",
+        "Consignas fijas que no aprovechan la previsión meteorológica ni la inercia térmica del edificio.",
+        "Falta de visibilidad sobre cuánto cuesta realmente cada equipo y por qué consume más ciertos días."
       ],
       "approach": [
-        "Mapeamos el proceso con quien lo hace cada día y elegimos los pasos que merece la pena automatizar.",
-        "Usamos IA para leer documentos y correos, extraer los datos y clasificarlos.",
-        "Conectamos el resultado con el ERP o el sistema de gestión para que no haya que volver a teclear nada.",
-        "Mantenemos a una persona en la validación de los casos dudosos.",
-        "Medimos el tiempo y los errores antes y después para comprobar la mejora."
+        "Auditamos la instalación, los sensores existentes, el medidor eléctrico y la tarifa real (3.0TD, 6.1TD o indexada).",
+        "Modelamos la dinámica térmica y energética del edificio o proceso con tus datos reales.",
+        "Desplegamos un optimizador MPC que calcula cada 15 minutos el plan óptimo cruzando meteo, horarios y precios.",
+        "Validamos primero el sistema en modo sombra (proponiendo consignas sin actuar) con límites estrictos de confort y seguridad.",
+        "Activamos el control supervisado con confirmación de órdenes, retorno automático al control local y explicabilidad de cada ahorro."
       ],
       "cases": [
-        "Gestión de facturas de proveedores: lectura, validación y contabilización.",
-        "Entrada de pedidos recibidos por correo o en PDF.",
-        "Clasificación y enrutamiento de correos y solicitudes.",
-        "Generación de informes periódicos a partir de varias fuentes."
+        "Climatización industrial y unidades de tratamiento de aire (UTA / HVAC): preclimatización en horas valle (P6) y control de picos.",
+        "Frío industrial y cámaras frigoríficas: gestión de la inercia térmica según el precio horario de la energía.",
+        "Edificios terciarios, centros y naves con horarios programados y tarifas de 6 periodos.",
+        "Equipos auxiliares (compresores, bombas, calderas) con techos de potencia contratada."
       ],
       "faq": [
         {
-          "q": "¿En qué se diferencia del RPA tradicional?",
-          "a": "El RPA repite clics sobre pantallas fijas y se rompe cuando cambia el formato. La IA entiende documentos y textos variables, de modo que cubre casos que el RPA no puede."
+          "q": "¿Puede la IA comprometer el confort o la temperatura de seguridad del proceso?",
+          "a": "No. El sistema separa estrictamente el objetivo del usuario de la orden de la IA y aplica límites duros de confort e histéresis que nunca se superan, con retorno automático al control local si hace falta."
         },
         {
-          "q": "¿Sustituye a las personas del equipo?",
-          "a": "El objetivo es quitarles el trabajo repetitivo para que se dediquen a tareas de más valor. Los casos dudosos los sigue validando una persona."
+          "q": "¿Cómo sabemos que ahorra antes de dejarlo actuar en automático?",
+          "a": "Empezamos siempre en modo sombra: el modelo calcula planes cada 15 minutos sobre datos reales y compara el consumo simulado frente al real hasta validar las métricas con tu equipo."
         },
         {
-          "q": "¿Por dónde se empieza?",
-          "a": "Por un proceso acotado, con volumen y reglas claras. Una vez funciona, se extiende a otros."
+          "q": "¿Qué datos hacen falta para empezar?",
+          "a": "Lecturas de temperatura/estado del equipo, un medidor eléctrico (o curva cuartohoraria de la distribuidora) y la tarifa contratada. Las previsiones meteorológicas y precios se integran automáticamente."
         }
       ]
     }

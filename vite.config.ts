@@ -4,8 +4,8 @@ import path from "path";
 import viteImagemin from "unplugin-imagemin/vite";
 import fs from "fs";
 import { localizeHtml, renderLlmsTxt, renderSitemap, type Locales } from "./src/lib/seo-build";
-import { LANGS } from "./src/lib/seo";
-import { ALL_PAGES, pageFromPath, pagePath } from "./src/lib/pages";
+import { LANGS, SITE_URL } from "./src/lib/seo";
+import { ALL_PAGES, LEGACY_REDIRECTS, pageFromPath, pagePath } from "./src/lib/pages";
 
 const readLocale = (lang: string, file: string) =>
   JSON.parse(fs.readFileSync(path.resolve(__dirname, `src/locales/${lang}/${file}.json`), "utf8"));
@@ -45,6 +45,15 @@ const seoPlugin = (): Plugin => {
           fs.mkdirSync(path.dirname(file), { recursive: true });
           fs.writeFileSync(file, localizeHtml(template, lang, page, locales));
         }
+      }
+      for (const { from, to } of LEGACY_REDIRECTS) {
+        const file = path.join(outDir, from, "index.html");
+        const targetUrl = `${SITE_URL}${to}`;
+        fs.mkdirSync(path.dirname(file), { recursive: true });
+        fs.writeFileSync(
+          file,
+          `<!doctype html><html><head><meta charset="UTF-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="${targetUrl}"><meta http-equiv="refresh" content="0; url=${to}"><title>NDXai</title></head><body><a href="${to}">${targetUrl}</a></body></html>`,
+        );
       }
       fs.writeFileSync(path.join(outDir, "sitemap.xml"), renderSitemap(new Date().toISOString().slice(0, 10)));
       fs.writeFileSync(path.join(outDir, "llms.txt"), renderLlmsTxt(locales));

@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "NDXai | Consultora d'IA per a la indústria a Vic (Barcelona)",
-    "description": "Consultora d'IA a Vic (Barcelona). Manteniment predictiu, visió artificial, bessons digitals i automatització a mida per a la indústria i les pimes.",
+    "description": "Consultora d'IA a Vic (Barcelona). Manteniment predictiu, visió artificial, bessons digitals i optimització energètica amb IA per a la indústria.",
     "ogLocale": "ca_ES",
     "languageName": "Català",
     "switchLabel": "Idioma"
@@ -54,7 +54,7 @@
   "aboutPage": {
     "eyebrow": "Sobre NDXai",
     "title": "Què és NDXai?",
-    "valueProp": "NDXai (Neural Dynamics AI) és una consultora d'intel·ligència artificial amb seu a Vic (Barcelona) que dissenya, desenvolupa i implanta solucions d'IA a mida —manteniment predictiu, visió artificial, bessons digitals, agents d'IA, analítica avançada i automatització— per a empreses industrials i pimes que volen reduir costos i guanyar eficiència.",
+    "valueProp": "NDXai (Neural Dynamics AI) és una consultora d'intel·ligència artificial amb seu a Vic (Barcelona) que dissenya, desenvolupa i implanta solucions d'IA a mida —manteniment predictiu, visió artificial, bessons digitals, agents d'IA, analítica avançada i optimització energètica— per a empreses industrials i pimes que volen reduir costos i guanyar eficiència.",
     "ctaPrimary": "Parla amb l'equip",
     "ctaSecondary": "Veure dades clau",
     "highlights": [
@@ -115,10 +115,10 @@
         },
         {
           "id": "optimization",
-          "tag": "Hores alliberades",
-          "summary": "Automatitzem factures, albarans, comandes i fluxos repetitius connectats al teu ERP.",
-          "title": "Automatització intel·ligent",
-          "text": "Implementem sistemes d'IA que automatitzen processos repetitius i administratius, reduint errors i alliberant temps valuós per al teu equip.\nD'aquesta manera, el personal pot centrar-se en tasques de més valor estratègic, com la innovació o la relació amb clients. Un exemple seria l'automatització de la gestió de factures o del processament de comandes, que pot reduir dràsticament els temps de resposta i augmentar la productivitat."
+          "tag": "Menys cost elèctric",
+          "summary": "Desplacem consums cap a hores vall i controlem pics de potència en climatització i processos industrials amb IA.",
+          "title": "Optimització energètica",
+          "text": "Desenvolupem sistemes d'optimització energètica amb IA i control predictiu (MPC) per a climatització industrial (HVAC/UTA), fred industrial i equips d'alt consum. Creuant previsions meteorològiques, inèrcia tèrmica i tarifes elèctriques multiperíode (3.0TD/6.1TD), calculem el pla òptim d'operació cada 15 minuts.\nD'aquesta manera reduïm la factura elèctrica i els pics de potència mantenint sempre el confort i els límits operatius de la planta, validat primer en mode ombra abans d'actuar en automàtic."
         }
       ]
     },
@@ -132,11 +132,11 @@
         {
           "id": "manufacturing",
           "tab": "Indústria i planta",
-          "title": "Maquinària crítica i línies automatitzades",
-          "pain": "Aturades imprevistes, manteniment reactiu i colls d'ampolla difícils de mesurar a planta.",
-          "solution": "Connectem sensors, PLC i històrics per anticipar avaries i simular escenaris de producció abans d'executar canvis.",
-          "metric": "Manteniment planificat i més OEE",
-          "services": ["predictive", "digital"]
+          "title": "Maquinària crítica, energia i línies automatitzades",
+          "pain": "Aturades imprevistes, pics de consum elèctric en hores punta i manteniment reactiu a planta.",
+          "solution": "Connectem sensors, PLC, climatització i tarifes elèctriques per anticipar avaries i optimitzar el consum energètic amb IA.",
+          "metric": "Més OEE i menor cost energètic",
+          "services": ["predictive", "optimization"]
         },
         {
           "id": "food-pharma",
@@ -150,20 +150,20 @@
         {
           "id": "logistics",
           "tab": "Logística i distribució",
-          "title": "Demanda variable, estocs i rutes complexes",
-          "pain": "Excés d'estoc immobilitzat, trencaments de servei en pics de demanda i planificació manual.",
-          "solution": "Models predictius de demanda i optimització d'inventaris i repartiments integrats amb el vostre ERP.",
-          "metric": "Menys estoc mort i menys retards",
+          "title": "Demanda variable, fred industrial i rutes complexes",
+          "pain": "Excés d'estoc immobilitzat, càmeres frigorífiques amb alt consum en hores punta i planificació manual.",
+          "solution": "Models predictius de demanda i optimització energètica del fred industrial integrats amb les tarifes i el vostre ERP.",
+          "metric": "Menys estoc mort i menys factura",
           "services": ["analytics", "optimization"]
         },
         {
           "id": "smes",
           "tab": "Pimes i operacions",
-          "title": "Càrrega administrativa i atenció repetitiva",
-          "pain": "Equips saturats picant factures, albarans, correus o responent les mateixes consultes cada dia.",
-          "solution": "Automatització documental intel·ligent i agents d'IA entrenats amb el coneixement intern de l'empresa.",
+          "title": "Atenció repetitiva i gestió del coneixement",
+          "pain": "Equips saturats responent les mateixes consultes comercials, tècniques o administratives cada dia.",
+          "solution": "Agents d'IA i analítica entrenats amb els manuals, catàlegs i dades internes de l'empresa.",
           "metric": "Hores recuperades cada setmana",
-          "services": ["optimization", "bots"]
+          "services": ["bots", "analytics"]
         }
       ]
     },
@@ -353,7 +353,7 @@
         {
           "key": "services",
           "label": "Serveis",
-          "value": "Manteniment predictiu, visió artificial, bessó digital, bots i agents d'IA, analítica avançada i automatització intel·ligent"
+          "value": "Manteniment predictiu, visió artificial, bessó digital, bots i agents d'IA, analítica avançada i optimització energètica"
         },
         {
           "key": "communication",
@@ -397,7 +397,7 @@
         },
         {
           "q": "Quin tipus de projectes d'IA fa NDXai?",
-          "a": "Manteniment predictiu, visió artificial per al control de qualitat, bessons digitals, bots i agents d'IA, analítica avançada i automatització de processos. Cada projecte es construeix amb les dades i el procés del client."
+          "a": "Manteniment predictiu, visió artificial per al control de qualitat, bessons digitals, bots i agents d'IA, analítica avançada i optimització energètica amb IA. Cada projecte es construeix amb les dades i el procés del client."
         },
         {
           "q": "On és NDXai i amb quines empreses treballa?",

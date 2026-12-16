@@ -17,10 +17,17 @@ export const PAGE_SLUGS: Record<ServiceId | LegalId, Record<Lang, string>> = {
   digital: { es: 'gemelo-digital', ca: 'besso-digital', en: 'digital-twin' },
   bots: { es: 'agentes-de-ia', ca: 'agents-ia', en: 'ai-agents' },
   analytics: { es: 'analitica-avanzada', ca: 'analitica-avancada', en: 'advanced-analytics' },
-  optimization: { es: 'automatizacion-inteligente', ca: 'automatitzacio-intelligent', en: 'intelligent-automation' },
+  optimization: { es: 'optimizacion-energetica', ca: 'optimitzacio-energetica', en: 'energy-optimization' },
   privacy: { es: 'privacidad', ca: 'privacitat', en: 'privacy' },
   notice: { es: 'aviso-legal', ca: 'avis-legal', en: 'legal-notice' },
 };
+
+// Redireccions estàtiques per conservar SEO d'URLs antigues reanomenades
+export const LEGACY_REDIRECTS: { from: string; to: string }[] = [
+  { from: '/automatizacion-inteligente/', to: '/optimizacion-energetica/' },
+  { from: '/ca/automatitzacio-intelligent/', to: '/ca/optimitzacio-energetica/' },
+  { from: '/en/intelligent-automation/', to: '/en/energy-optimization/' },
+];
 
 export type PageRef =
   | { kind: 'home' }

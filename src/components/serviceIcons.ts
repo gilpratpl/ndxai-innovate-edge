@@ -1,4 +1,4 @@
-import { BarChart, Bot, Box, Cog, Eye, TrendingUp, type LucideIcon } from 'lucide-react';
+import { BarChart, Bot, Box, Cog, Eye, Zap, type LucideIcon } from 'lucide-react';
 
 // Per id de servei (aboutPage.what.items als JSON d'idiomes)
 export const serviceIcons: Record<string, LucideIcon> = {
@@ -7,5 +7,5 @@ export const serviceIcons: Record<string, LucideIcon> = {
   digital: Box,
   bots: Bot,
   analytics: BarChart,
-  optimization: TrendingUp,
+  optimization: Zap,
 };

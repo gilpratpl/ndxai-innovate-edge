@@ -166,26 +166,41 @@ export const ServiceVisual = ({ id, className = 'h-32 w-full' }: ServiceVisualPr
       );
 
     default:
-      // optimization / intelligent automation
+      // optimization / AI energy optimization (tariff load shifting + MPC)
       return (
         <svg viewBox="0 0 360 128" fill="none" className={className} aria-hidden="true">
-          <path d="M62 64 H298" stroke="#3b82f6" strokeOpacity="0.3" strokeWidth="2.5" />
-          <path d="M62 64 H298" stroke="#06b6d4" strokeWidth="2.2" strokeDasharray="8 10" className="animate-dash-flow" />
-          {[
-            { x: 56, label: 'OCR / PDF', sub: 'INPUT', stroke: '#3b82f6' },
-            { x: 180, label: 'LLM + RULES', sub: 'VALIDATE', stroke: '#06b6d4' },
-            { x: 304, label: 'ERP SYNC', sub: 'AUTO', stroke: '#10b981' },
-          ].map((step) => (
-            <g key={step.label}>
-              <rect x={step.x - 42} y="38" width="84" height="52" rx="10" fill="#0f172a" fillOpacity="0.88" stroke={step.stroke} strokeWidth="1.5" />
-              <text x={step.x} y="60" textAnchor="middle" fill="#f8fafc" fontSize="8.5" fontWeight="600" fontFamily="JetBrains Mono, monospace">
-                {step.label}
-              </text>
-              <text x={step.x} y="75" textAnchor="middle" fill={step.stroke} fontSize="7.5" fontFamily="JetBrains Mono, monospace">
-                {step.sub}
-              </text>
-            </g>
-          ))}
+          {/* Tariff zones: off-peak (P6) vs peak (P1) */}
+          <rect x="20" y="20" width="110" height="84" rx="6" fill="#10b981" fillOpacity="0.1" stroke="#10b981" strokeOpacity="0.3" strokeDasharray="3 3" />
+          <text x="28" y="34" fill="#34d399" fontSize="8" fontFamily="JetBrains Mono, monospace">P6 · VALL</text>
+          <rect x="142" y="20" width="114" height="84" rx="6" fill="#f59e0b" fillOpacity="0.09" stroke="#f59e0b" strokeOpacity="0.3" strokeDasharray="3 3" />
+          <text x="150" y="34" fill="#fbbf24" fontSize="8" fontFamily="JetBrains Mono, monospace">P1 · PUNTA</text>
+          <rect x="268" y="20" width="72" height="84" rx="6" fill="#3b82f6" fillOpacity="0.08" stroke="#3b82f6" strokeOpacity="0.25" strokeDasharray="3 3" />
+          <text x="276" y="34" fill="#60a5fa" fontSize="8" fontFamily="JetBrains Mono, monospace">P3 · PLA</text>
+
+          {/* Baseline unoptimized curve (peaks during P1) */}
+          <path
+            d="M24 90 Q80 86 132 76 T204 38 T268 74 T336 82"
+            stroke="#94a3b8"
+            strokeOpacity="0.45"
+            strokeWidth="1.6"
+            strokeDasharray="4 4"
+          />
+
+          {/* MPC optimized consumption curve (pre-heats/cools in P6, drops during P1) */}
+          <path
+            d="M24 88 Q68 44 126 52 Q160 88 206 86 Q254 84 294 72 L336 74"
+            stroke="#10b981"
+            strokeWidth="2.6"
+            strokeLinecap="round"
+          />
+          <circle cx="80" cy="52" r="4.5" fill="#10b981" className="animate-pulse-signal" />
+          <circle cx="204" cy="86" r="4.5" fill="#22d3ee" />
+
+          {/* Status badge */}
+          <rect x="242" y="8" width="98" height="18" rx="4" fill="#0f172a" fillOpacity="0.92" stroke="#10b981" strokeOpacity="0.7" />
+          <text x="291" y="20" textAnchor="middle" fill="#6ee7b7" fontSize="8.2" fontFamily="JetBrains Mono, monospace">
+            MPC · 15m OPT
+          </text>
         </svg>
       );
   }

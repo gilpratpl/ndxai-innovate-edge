@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "NDXai | Consultora de IA para la industria en Vic (Barcelona)",
-    "description": "Consultora de IA en Vic (Barcelona). Mantenimiento predictivo, visión artificial, gemelos digitales y automatización a medida para industria y pymes.",
+    "description": "Consultora de IA en Vic (Barcelona). Mantenimiento predictivo, visión artificial, gemelos digitales y optimización energética con IA para industria.",
     "ogLocale": "es_ES",
     "languageName": "Español",
     "switchLabel": "Idioma"
@@ -54,7 +54,7 @@
   "aboutPage": {
     "eyebrow": "Sobre NDXai",
     "title": "¿Qué es NDXai?",
-    "valueProp": "NDXai (Neural Dynamics AI) es una consultora de inteligencia artificial con sede en Vic (Barcelona) que diseña, desarrolla e implanta soluciones de IA a medida —mantenimiento predictivo, visión artificial, gemelos digitales, agentes de IA, analítica avanzada y automatización— para empresas industriales y pymes que quieren reducir costes y ganar eficiencia.",
+    "valueProp": "NDXai (Neural Dynamics AI) es una consultora de inteligencia artificial con sede en Vic (Barcelona) que diseña, desarrolla e implanta soluciones de IA a medida —mantenimiento predictivo, visión artificial, gemelos digitales, agentes de IA, analítica avanzada y optimización energética— para empresas industriales y pymes que quieren reducir costes y ganar eficiencia.",
     "ctaPrimary": "Habla con el equipo",
     "ctaSecondary": "Ver datos clave",
     "highlights": [
@@ -115,10 +115,10 @@
         },
         {
           "id": "optimization",
-          "tag": "Horas liberadas",
-          "summary": "Automatizamos facturas, albaranes, pedidos y flujos repetitivos conectados a tu ERP.",
-          "title": "Automatización inteligente",
-          "text": "Implementamos sistemas de IA que automatizan procesos repetitivos y administrativos, reduciendo errores y liberando tiempo valioso para tu equipo.\nDe esta manera, el personal puede centrarse en tareas de mayor valor estratégico, como la innovación o la relación con los clientes. Un ejemplo sería la automatización de la gestión de facturas o del procesamiento de pedidos, que puede reducir drásticamente los tiempos de respuesta y aumentar la productividad."
+          "tag": "Menor coste eléctrico",
+          "summary": "Desplazamos consumos hacia horas valle y controlamos picos de potencia en climatización y procesos industriales con IA.",
+          "title": "Optimización energética",
+          "text": "Desarrollamos sistemas de optimización energética con IA y control predictivo (MPC) para climatización industrial (HVAC/UTA), frío industrial y equipos de alto consumo. Cruzando previsiones meteorológicas, inercia térmica y tarifas eléctricas multiperiodo (3.0TD/6.1TD), calculamos el plan óptimo de operación cada 15 minutos.\nAsí reducimos la factura eléctrica y los picos de potencia manteniendo siempre el confort y los límites operativos de la planta, validado primero en modo sombra antes de actuar en automático."
         }
       ]
     },
@@ -132,11 +132,11 @@
         {
           "id": "manufacturing",
           "tab": "Industria y planta",
-          "title": "Maquinaria crítica y líneas automatizadas",
-          "pain": "Paradas imprevistas, mantenimiento reactivo y cuellos de botella difíciles de medir en planta.",
-          "solution": "Conectamos sensores, PLC e históricos para anticipar averías y simular escenarios de producción antes de aplicar cambios.",
-          "metric": "Mantenimiento planificado y mayor OEE",
-          "services": ["predictive", "digital"]
+          "title": "Maquinaria crítica, energía y líneas automatizadas",
+          "pain": "Paradas imprevistas, picos de consumo eléctrico en horas punta y mantenimiento reactivo en planta.",
+          "solution": "Conectamos sensores, PLC, climatización y tarifas eléctricas para anticipar averías y optimizar el consumo energético con IA.",
+          "metric": "Mayor OEE y menor coste energético",
+          "services": ["predictive", "optimization"]
         },
         {
           "id": "food-pharma",
@@ -150,20 +150,20 @@
         {
           "id": "logistics",
           "tab": "Logística y distribución",
-          "title": "Demanda variable, stock y rutas complejas",
-          "pain": "Exceso de stock inmovilizado, roturas en picos de demanda y planificación manual.",
-          "solution": "Modelos predictivos de demanda y optimización de inventarios y repartos integrados con tu ERP.",
-          "metric": "Menos stock parado y menos retrasos",
+          "title": "Demanda variable, frío industrial y rutas complejas",
+          "pain": "Exceso de stock inmovilizado, cámaras frigoríficas con alto consumo en horas punta y planificación manual.",
+          "solution": "Modelos predictivos de demanda y optimización energética del frío industrial integrados con las tarifas y tu ERP.",
+          "metric": "Menos stock parado y menos factura",
           "services": ["analytics", "optimization"]
         },
         {
           "id": "smes",
           "tab": "Pymes y operaciones",
-          "title": "Carga administrativa y atención repetitiva",
-          "pain": "Equipos saturados picando facturas, albaranes, correos o respondiendo siempre las mismas consultas.",
-          "solution": "Automatización documental inteligente y agentes de IA entrenados con el conocimiento interno de tu empresa.",
+          "title": "Atención repetitiva y gestión del conocimiento",
+          "pain": "Equipos saturados respondiendo cada día las mismas consultas comerciales, técnicas o administrativas.",
+          "solution": "Agentes de IA y analítica entrenados con los manuales, catálogos y datos internos de tu empresa.",
           "metric": "Horas recuperadas cada semana",
-          "services": ["optimization", "bots"]
+          "services": ["bots", "analytics"]
         }
       ]
     },
@@ -353,7 +353,7 @@
         {
           "key": "services",
           "label": "Servicios",
-          "value": "Mantenimiento predictivo, visión artificial, gemelo digital, bots y agentes de IA, analítica avanzada y automatización inteligente"
+          "value": "Mantenimiento predictivo, visión artificial, gemelo digital, bots y agentes de IA, analítica avanzada y optimización energética"
         },
         {
           "key": "communication",
@@ -397,7 +397,7 @@
         },
         {
           "q": "¿Qué tipo de proyectos de IA hace NDXai?",
-          "a": "Mantenimiento predictivo, visión artificial para control de calidad, gemelos digitales, bots y agentes de IA, analítica avanzada y automatización de procesos. Cada proyecto se construye con los datos y el proceso del cliente."
+          "a": "Mantenimiento predictivo, visión artificial para control de calidad, gemelos digitales, bots y agentes de IA, analítica avanzada y optimización energética con IA. Cada proyecto se construye con los datos y el proceso del cliente."
         },
         {
           "q": "¿Dónde está NDXai y con qué empresas trabaja?",

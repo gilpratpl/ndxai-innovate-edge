@@ -209,40 +209,40 @@
       ]
     },
     "optimization": {
-      "seoTitle": "Intelligent process automation with AI | NDXai",
-      "seoDescription": "Automate invoices, orders and admin tasks with AI: document data extraction, classification and integration with your ERP.",
-      "h1": "Intelligent process automation with AI",
+      "seoTitle": "AI energy optimization for industry & HVAC | NDXai",
+      "seoDescription": "Cut electricity bills in industrial HVAC and high-load processes using AI and Model Predictive Control (MPC) aligned with tariffs and weather.",
+      "h1": "AI energy optimization for industrial plants & HVAC",
       "problems": [
-        "Hours spent keying in data from invoices, delivery notes or orders.",
-        "Transcription errors that are caught late.",
-        "Processes that depend on the one person who knows how they are done.",
-        "Long response times because work piles up in queues."
+        "High electricity bills from running thermal loads during expensive peak tariff periods.",
+        "Peak-demand penalties triggered when multiple HVAC or industrial units start simultaneously.",
+        "Static setpoints that ignore weather forecasts and building thermal inertia.",
+        "Limited visibility into what each asset costs to run and why consumption spikes."
       ],
       "approach": [
-        "We map the process with the people who run it every day and pick the steps worth automating.",
-        "We use AI to read documents and emails, extract the data and classify them.",
-        "We connect the output to the ERP or management system so nothing has to be typed twice.",
-        "We keep a person in the loop to validate borderline cases.",
-        "We measure time and errors before and after to confirm the improvement."
+        "We audit your assets, existing sensors, power metering, and real electricity tariff structure.",
+        "We model the thermal and energy dynamics of the building or process from historical data.",
+        "We deploy an MPC optimizer that computes optimal 15-minute operating plans using weather, schedules, and tariffs.",
+        "We validate the system in shadow mode first (proposing actions without writing) under hard comfort and safety bounds.",
+        "We enable supervised automated control with command acknowledgement, automatic local fallback, and explainable savings."
       ],
       "cases": [
-        "Supplier invoice handling: reading, validation and posting.",
-        "Entry of orders received by email or as PDFs.",
-        "Classification and routing of emails and requests.",
-        "Regular reports generated from several sources."
+        "Industrial HVAC and air-handling units (AHUs): off-peak pre-conditioning and peak shaving.",
+        "Industrial refrigeration and cold rooms: leveraging thermal inertia against hourly energy prices.",
+        "Commercial buildings, schools, and warehouses with scheduled occupancy and multi-period tariffs.",
+        "High-load auxiliary equipment (compressors, pumps, chillers) under contracted power caps."
       ],
       "faq": [
         {
-          "q": "How is it different from traditional RPA?",
-          "a": "RPA repeats clicks on fixed screens and breaks when the format changes. AI understands variable documents and text, so it covers cases RPA cannot."
+          "q": "Can AI ever compromise comfort or process safety limits?",
+          "a": "No. User target schedules are strictly separated from AI setpoints, hard comfort and hysteresis bounds are enforced, and local fallback takes over automatically if needed."
         },
         {
-          "q": "Does it replace people on the team?",
-          "a": "The aim is to take repetitive work off them so they can focus on higher-value tasks. Borderline cases are still validated by a person."
+          "q": "How do we verify savings before letting it control equipment?",
+          "a": "We always start in shadow mode: the optimizer computes 15-minute plans on live data and compares simulated vs. actual energy cost until your team signs off."
         },
         {
-          "q": "Where do we start?",
-          "a": "With one well-defined process that has volume and clear rules. Once it works, it is extended to others."
+          "q": "What data is needed to get started?",
+          "a": "Asset temperature/status telemetry, an electricity meter (or quarter-hourly utility curve), and your contracted tariff. Weather forecasts and price feeds are integrated automatically."
         }
       ]
     }

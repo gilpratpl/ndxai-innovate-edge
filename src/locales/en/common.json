@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "NDXai | AI consultancy for manufacturing in Vic, Barcelona",
-    "description": "AI consultancy based in Vic (Barcelona). Predictive maintenance, computer vision, digital twins and custom automation for manufacturers and SMEs.",
+    "description": "AI consultancy based in Vic (Barcelona). Predictive maintenance, computer vision, digital twins, and AI energy optimization for manufacturing.",
     "ogLocale": "en_GB",
     "languageName": "English",
     "switchLabel": "Language"
@@ -54,7 +54,7 @@
   "aboutPage": {
     "eyebrow": "About NDXai",
     "title": "What is NDXai?",
-    "valueProp": "NDXai (Neural Dynamics AI) is an artificial intelligence consultancy based in Vic (Barcelona, Spain) that designs, builds and deploys custom AI solutions (predictive maintenance, computer vision, digital twins, AI agents, advanced analytics and automation) for industrial companies and SMEs that want to cut costs and work more efficiently.",
+    "valueProp": "NDXai (Neural Dynamics AI) is an artificial intelligence consultancy based in Vic (Barcelona, Spain) that designs, builds and deploys custom AI solutions (predictive maintenance, computer vision, digital twins, AI agents, advanced analytics and energy optimization) for industrial companies and SMEs that want to cut costs and work more efficiently.",
     "ctaPrimary": "Talk to the team",
     "ctaSecondary": "See key facts",
     "highlights": [
@@ -115,10 +115,10 @@
         },
         {
           "id": "optimization",
-          "tag": "Hours saved",
-          "summary": "Automate invoices, delivery notes, orders, and repetitive back-office flows synced with your ERP.",
-          "title": "Intelligent automation",
-          "text": "We implement AI systems that automate repetitive and administrative processes, reducing errors and freeing up valuable time for your team.\nThis allows staff to focus on higher-value strategic tasks such as innovation or customer relations. For instance, automating invoice management or order processing can drastically reduce response times and increase productivity."
+          "tag": "Lower energy bill",
+          "summary": "Shift energy loads into off-peak tariffs and shave power peaks in industrial HVAC and processes with AI.",
+          "title": "Energy optimization",
+          "text": "We build AI energy optimization and Model Predictive Control (MPC) systems for industrial HVAC/air-handling units, industrial refrigeration, and high-consumption machinery. Combining weather forecasts, building thermal inertia, and multi-period electricity tariffs, our optimizer computes the optimal operating plan every 15 minutes.\nThis reduces electricity costs and peak demand charges while strictly respecting comfort and operational bounds, validated in shadow mode before enabling automated control."
         }
       ]
     },
@@ -132,11 +132,11 @@
         {
           "id": "manufacturing",
           "tab": "Manufacturing",
-          "title": "Critical machinery & automated lines",
-          "pain": "Unplanned stops, reactive maintenance, and hard-to-measure bottlenecks on the shop floor.",
-          "solution": "We connect sensors, PLCs, and historical logs to predict failures and simulate production scenarios safely.",
-          "metric": "Planned maintenance & higher OEE",
-          "services": ["predictive", "digital"]
+          "title": "Critical machinery, energy & automated lines",
+          "pain": "Unplanned stops, high electricity peaks during peak tariff hours, and reactive shop-floor maintenance.",
+          "solution": "We connect sensors, PLCs, HVAC systems, and electricity tariffs to anticipate failures and optimize energy use with AI.",
+          "metric": "Higher OEE & lower energy cost",
+          "services": ["predictive", "optimization"]
         },
         {
           "id": "food-pharma",
@@ -150,20 +150,20 @@
         {
           "id": "logistics",
           "tab": "Logistics",
-          "title": "Variable demand, stock & complex routes",
-          "pain": "Excess tied-up inventory, stockouts during demand spikes, and manual route planning.",
-          "solution": "Demand forecasting models and inventory/route optimization integrated straight into your ERP.",
-          "metric": "Less dead stock & fewer delays",
+          "title": "Variable demand, cold storage & complex routes",
+          "pain": "Excess tied-up inventory, high energy bills in cold rooms during peak tariffs, and manual planning.",
+          "solution": "Demand forecasting models and AI energy optimization for industrial cooling synced with tariffs and your ERP.",
+          "metric": "Less dead stock & lower bills",
           "services": ["analytics", "optimization"]
         },
         {
           "id": "smes",
           "tab": "SMEs & Ops",
-          "title": "Admin overload & repetitive support",
-          "pain": "Teams buried in invoices, delivery notes, emails, or answering the same questions every day.",
-          "solution": "Intelligent document automation and AI agents grounded in your company's own knowledge base.",
+          "title": "Repetitive support & internal knowledge",
+          "pain": "Teams answering the same sales, technical, or back-office questions manually every day.",
+          "solution": "AI agents and analytics grounded in your company's manuals, catalogs, and internal data.",
           "metric": "Hours reclaimed every week",
-          "services": ["optimization", "bots"]
+          "services": ["bots", "analytics"]
         }
       ]
     },
@@ -353,7 +353,7 @@
         {
           "key": "services",
           "label": "Services",
-          "value": "Predictive maintenance, computer vision, digital twin, AI bots and agents, advanced analytics and intelligent automation"
+          "value": "Predictive maintenance, computer vision, digital twin, AI bots and agents, advanced analytics and energy optimization"
         },
         {
           "key": "communication",
@@ -397,7 +397,7 @@
         },
         {
           "q": "What kind of AI projects does NDXai do?",
-          "a": "Predictive maintenance, computer vision for quality control, digital twins, AI bots and agents, advanced analytics and process automation. Every project is built around the client's own data and process."
+          "a": "Predictive maintenance, computer vision for quality control, digital twins, AI bots and agents, advanced analytics and AI energy optimization. Every project is built around the client's own data and process."
         },
         {
           "q": "Where is NDXai based and who does it work with?",

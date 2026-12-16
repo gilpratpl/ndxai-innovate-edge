@@ -209,40 +209,40 @@
       ]
     },
     "optimization": {
-      "seoTitle": "Automatització intel·ligent de processos amb IA | NDXai",
-      "seoDescription": "Automatitza factures, comandes i tasques administratives amb IA: extracció de dades de documents, classificació i integració amb el teu ERP.",
-      "h1": "Automatització intel·ligent de processos amb IA",
+      "seoTitle": "Optimització energètica amb IA per a la indústria | NDXai",
+      "seoDescription": "Redueix la factura elèctrica en climatització (HVAC) i processos industrials amb IA i control predictiu (MPC) segons tarifes horàries i meteo.",
+      "h1": "Optimització energètica amb IA per a la indústria i climatització",
       "problems": [
-        "Hores dedicades a introduir a mà dades de factures, albarans o comandes.",
-        "Errors de transcripció que es detecten tard.",
-        "Processos que depenen d'una sola persona que sap com es fan.",
-        "Temps de resposta llargs perquè la feina s'acumula en cues."
+        "Factura elèctrica elevada per concentrar consums en hores punta (P1/P2) amb tarifes multiperíode.",
+        "Penalitzacions per pics de potència en engegar equips tèrmics o climatitzadores alhora.",
+        "Consignes fixes que no aprofiten la previsió meteorològica ni la inèrcia tèrmica de l'edifici.",
+        "Manca de visibilitat sobre quant costa realment cada equip i per què consumeix més certs dies."
       ],
       "approach": [
-        "Mapem el procés amb qui el fa cada dia i triem els passos que val la pena automatitzar.",
-        "Fem servir IA per llegir documents i correus, extreure'n les dades i classificar-los.",
-        "Connectem el resultat amb l'ERP o el sistema de gestió perquè no calgui tornar a teclejar res.",
-        "Mantenim una persona en la validació dels casos dubtosos.",
-        "Mesurem el temps i els errors abans i després per comprovar la millora."
+        "Auditem la instal·lació, els sensors existents, el mesurador elèctric i la tarifa real (3.0TD, 6.1TD o indexada).",
+        "Modelem la dinàmica tèrmica i energètica de l'edifici o procés amb les teves dades reals.",
+        "Despleguem un optimitzador MPC que calcula cada 15 minuts el pla òptim creuant meteo, ocupació i preus horaris.",
+        "Validem el sistema primer en mode ombra (proposant consignes sense actuar) amb límits estrictes de confort i seguretat.",
+        "Activem el control supervisat amb confirmació d'ordres, retorn automàtic al control local i explicabilitat de cada estalvi."
       ],
       "cases": [
-        "Gestió de factures de proveïdors: lectura, validació i comptabilització.",
-        "Entrada de comandes rebudes per correu o en PDF.",
-        "Classificació i encaminament de correus i sol·licituds.",
-        "Generació d'informes periòdics a partir de diverses fonts."
+        "Climatització industrial i unitats de tractament d'aire (UTA / HVAC): preclimatització en hores vall (P6) i reducció de pics.",
+        "Fred industrial i càmeres frigorífiques: gestió de la inèrcia tèrmica segons el preu horari de l'energia.",
+        "Edificis terciaris, escoles i naus amb ocupació programada i tarifes de 6 períodes.",
+        "Equips auxiliars (compressors, bombes, calderes) amb sostres de potència contractada."
       ],
       "faq": [
         {
-          "q": "En què es diferencia de l'RPA tradicional?",
-          "a": "L'RPA repeteix clics sobre pantalles fixes i es trenca quan canvia el format. La IA entén documents i textos variables, de manera que cobreix casos que l'RPA no pot."
+          "q": "La IA pot comprometre el confort o la temperatura de seguretat del procés?",
+          "a": "No. El sistema separa estrictament l'objectiu de l'usuari de l'ordre de la IA i aplica límits durs de confort i histèresi que mai no es poden traspassar, amb retorn automàtic al control local si cal."
         },
         {
-          "q": "Substitueix les persones de l'equip?",
-          "a": "L'objectiu és treure'ls la feina repetitiva perquè es dediquin a tasques de més valor. Els casos dubtosos els continua validant una persona."
+          "q": "Com sabem que estalvia abans de deixar-lo actuar en automàtic?",
+          "a": "Comencem sempre en mode ombra: el model calcula plans cada 15 minuts sobre dades reals i compara el consum simulat amb el real fins a validar les mètriques amb el teu equip."
         },
         {
-          "q": "Per on es comença?",
-          "a": "Per un procés acotat, amb volum i regles clares. Un cop funciona, s'estén a d'altres."
+          "q": "Quines dades calen per començar?",
+          "a": "Lectures de temperatura/estat de l'equip, un mesurador elèctric (o corba quart-horària de la distribuïdora) i la tarifa contractada. Les previsions meteorològiques i preus s'integren automàticament."
         }
       ]
     }
