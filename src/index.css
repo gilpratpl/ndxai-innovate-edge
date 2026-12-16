@@ -2,81 +2,81 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
 All colors MUST be HSL.
 */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
+    --background: 210 25% 98%;
+    --foreground: 222 47% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 222 47% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover-foreground: 222 47% 10%;
 
-    --primary: 217 91% 60%;
+    --primary: 217 91% 54%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 189 94% 43%;
+    --secondary: 191 92% 40%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
+    --muted: 214 30% 94%;
+    --muted-foreground: 215 18% 42%;
 
-    --accent: 189 94% 43%;
+    --accent: 191 92% 40%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 217 91% 60%;
+    --border: 214 26% 88%;
+    --input: 214 26% 88%;
+    --ring: 217 91% 54%;
 
-    --radius: 1rem;
+    --radius: 0.9rem;
 
-    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(189 94% 43%));
-    --gradient-dark: linear-gradient(135deg, hsl(217 91% 35%), hsl(189 94% 28%));
-    --gradient-subtle: linear-gradient(180deg, hsl(217 91% 60% / 0.1), hsl(189 94% 43% / 0.05));
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 54%), hsl(191 92% 42%));
+    --gradient-dark: linear-gradient(135deg, hsl(222 47% 9%), hsl(217 50% 14%));
+    --gradient-subtle: linear-gradient(180deg, hsl(217 91% 54% / 0.08), hsl(191 92% 42% / 0.04));
 
-    --shadow-glow: 0 0 40px hsl(217 91% 60% / 0.3);
-    --shadow-soft: 0 10px 40px -10px hsl(222 47% 11% / 0.1);
+    --shadow-glow: 0 0 40px hsl(217 91% 54% / 0.25);
+    --shadow-soft: 0 12px 36px -12px hsl(222 47% 10% / 0.08);
   }
 
   .dark {
-    --background: 222 47% 7%;
+    --background: 222 47% 6%;
     --foreground: 210 40% 98%;
 
-    --card: 222 47% 11%;
+    --card: 222 40% 10%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222 47% 11%;
+    --popover: 222 40% 10%;
     --popover-foreground: 210 40% 98%;
 
     --primary: 217 91% 60%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 189 94% 43%;
+    --secondary: 191 94% 46%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 65%;
+    --muted: 220 30% 15%;
+    --muted-foreground: 215 20% 68%;
 
-    --accent: 189 94% 43%;
+    --accent: 191 94% 46%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217 33% 17%;
-    --input: 217 33% 17%;
+    --border: 218 28% 18%;
+    --input: 218 28% 18%;
     --ring: 217 91% 60%;
 
-    --shadow-glow: 0 0 40px hsl(217 91% 60% / 0.2);
-    --shadow-soft: 0 10px 40px -10px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 40px hsl(217 91% 60% / 0.22);
+    --shadow-soft: 0 12px 40px -12px hsl(0 0% 0% / 0.55);
   }
 }
 
@@ -86,7 +86,11 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground font-sans;
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-display;
   }
 
   p {
@@ -100,7 +104,7 @@ All colors MUST be HSL.
   @keyframes fade-in {
     from {
       opacity: 0;
-      transform: translateY(10px);
+      transform: translateY(12px);
     }
 
     to {
@@ -110,11 +114,52 @@ All colors MUST be HSL.
   }
 
   .animate-fade-in {
-    animation: fade-in 0.3s ease-out;
+    animation: fade-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes scan-line {
+    0%, 100% {
+      transform: translateY(0);
+      opacity: 0.25;
+    }
+    50% {
+      transform: translateY(92px);
+      opacity: 0.9;
+    }
+  }
+
+  .animate-scan-line {
+    animation: scan-line 3.2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-signal {
+    0%, 100% {
+      opacity: 0.45;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.18);
+    }
+  }
+
+  .animate-pulse-signal {
+    animation: pulse-signal 2.2s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  @keyframes dash-flow {
+    to {
+      stroke-dashoffset: -48;
+    }
+  }
+
+  .animate-dash-flow {
+    animation: dash-flow 2.4s linear infinite;
   }
 
   @keyframes blue-pulse-border {
-
     0%,
     100% {
       box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7),
@@ -135,8 +180,33 @@ All colors MUST be HSL.
   }
 }
 
-@layer base {
+@layer utilities {
+  .bg-grid-industrial {
+    background-size: 36px 36px;
+    background-image:
+      linear-gradient(to right, hsl(var(--border) / 0.45) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--border) / 0.45) 1px, transparent 1px);
+  }
 
+  .bg-grid-dark {
+    background-size: 40px 40px;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-scan-line,
+  .animate-pulse-signal,
+  .animate-dash-flow,
+  .animate-blue-pulse-border {
+    animation: none !important;
+  }
+}
+
+@layer base {
   pre,
   code,
   kbd,

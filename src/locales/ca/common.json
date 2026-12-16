@@ -14,11 +14,43 @@
   "nav.about": "Qui som",
   "nav.contact": "Contacte",
   "nav.blog": "Blog",
+  "nav.demo": "Demana demo",
+  "hero.badge": "VIC · OSONA · IA INDUSTRIAL A MIDA",
   "hero.title": "Transformem la indústria amb",
   "hero.titleHighlight": "Intel·ligència Artificial",
   "hero.subtitle": "A Neural Dynamics AI desenvolupem solucions d'IA personalitzades que optimitzen processos industrials, augmenten l'eficiència i redueixen els costos operatius.",
   "hero.cta": "Sol·licita una demo",
   "hero.ctaSecondary": "Veure serveis",
+  "hero.console": {
+    "live": "SIMULACIÓ EN VIU",
+    "predictive": {
+      "tab": "Predictiu",
+      "title": "Monitorització de vibració · Motor M-04",
+      "status": "Anomalia detectada",
+      "metric1Label": "Antelació avaria",
+      "metric1Value": "+72 h",
+      "metric2Label": "Confiança model",
+      "metric2Value": "98.4%"
+    },
+    "vision": {
+      "tab": "Visió IA",
+      "title": "Inspecció òptica · Línia qualitat #2",
+      "status": "Defecte aïllat",
+      "metric1Label": "Temps inferència",
+      "metric1Value": "12 ms",
+      "metric2Label": "Precisió peça",
+      "metric2Value": "99.6%"
+    },
+    "digital": {
+      "tab": "Bessó digital",
+      "title": "Simulació de planta · Flux producció",
+      "status": "Escenari òptim",
+      "metric1Label": "Millora OEE",
+      "metric1Value": "+14.2%",
+      "metric2Label": "Aturades prova",
+      "metric2Value": "0"
+    }
+  },
   "aboutPage": {
     "eyebrow": "Sobre NDXai",
     "title": "Què és NDXai?",
@@ -27,8 +59,8 @@
     "ctaSecondary": "Veure dades clau",
     "highlights": [
       {
-        "value": "5",
-        "label": "especialistes en IA, dades i cloud"
+        "value": "100%",
+        "label": "IA a mida per a cada procés"
       },
       {
         "value": "6",
@@ -40,65 +72,119 @@
       }
     ],
     "what": {
-      "title": "Què fa NDXai",
+      "title": "Solucions d'IA a mida per a la teva operativa",
+      "subtitle": "Cada projecte s'entrena amb les teves dades i s'integra als teus sistemes. Tria una àrea per veure casos i enfocament.",
       "showMore": "Veure més",
       "showLess": "Veure menys",
-      "pageLink": "Pàgina del servei",
+      "pageLink": "Explorar solució",
       "items": [
         {
           "id": "predictive",
+          "tag": "Menys aturades",
+          "summary": "Detectem anomalies en vibració, temperatura o consum abans que una màquina falli.",
           "title": "Manteniment predictiu",
           "text": "Cada parada per avaria és una pèrdua irrecuperable de temps i recursos. Amb sistemes basats en dades històriques i models d'IA, anticipem fallades abans que passin, permetent planificar les intervencions tècniques amb antelació. Això redueix costos de manteniment i evita interrupcions inesperades en la producció.\nPer exemple, en una planta industrial, el sistema pot detectar patrons anòmals en la vibració d'un motor o en la temperatura d'una bomba, avisant l'equip tècnic abans que es produeixi una avaria greu."
         },
         {
           "id": "vision",
+          "tag": "Qualitat 100%",
+          "summary": "Inspecció automàtica en línia per detectar microdefectes i evitar lots rebutjats.",
           "title": "Visió artificial",
           "text": "Els models de visió per computador inspeccionen productes amb una precisió superior a la humana. Mitjançant xarxes neuronals profundes, detectem defectes microscòpics o irregularitats en línies de producció, assegurant estàndards de qualitat consistents i reduint el rebuig de productes.\nAixò és especialment útil en sectors com el farmacèutic o l'alimentari, on la detecció automàtica de defectes pot evitar lots defectuosos i millorar la traçabilitat dels productes."
         },
         {
           "id": "digital",
+          "tag": "Zero risc",
+          "summary": "Simula canvis de línia, paràmetres o capacitat abans de tocar la planta real.",
           "title": "Bessó digital",
           "text": "Els bessons digitals són rèpliques virtuals exactes de les teves operacions físiques. Permeten simular canvis en processos, provar millores o predir resultats sense aturar la producció.\nAquesta tecnologia ajuda a reduir riscos i accelera la innovació: per exemple, una fàbrica pot provar virtualment una nova configuració de màquines o un canvi en el flux de treball abans d'implementar-lo realment, estalviant temps i costos."
         },
         {
           "id": "bots",
+          "tag": "Resposta 24/7",
+          "summary": "Agents connectats als teus manuals, ERP o web per respondre clients i equip a l'instant.",
           "title": "Bots i agents d'IA",
           "text": "Desenvolupem bots i agents d'IA adaptats a diferents necessitats: integració en webs o apps, agents per consultar informació interna o per donar suport a clients.\nAquests sistemes automatitzen tasques repetitives, ofereixen respostes immediates i milloren l'experiència d'usuari. Per exemple, un bot d'atenció al client pot resoldre dubtes freqüents sobre comandes o facturació, mentre un agent intern pot ajudar l'equip a trobar documents o dades de forma instantània."
         },
         {
           "id": "analytics",
+          "tag": "Decisions amb dades",
+          "summary": "Models de previsió de demanda, estocs, rutes i marges a partir dels teus històrics.",
           "title": "Analítica avançada",
           "text": "Convertim les dades de la teva empresa en un avantatge competitiu mitjançant tècniques d'Intel·ligència Artificial i Aprenentatge Automàtic. Creem models que permeten preveure vendes, optimitzar la gestió d'estocs, segmentar clients o definir preus dinàmics.\nAixò permet prendre decisions més informades i millorar l'eficiència empresarial. Per exemple, un comerç pot ajustar les seves promocions segons la demanda prevista o una empresa logística pot optimitzar les rutes de repartiment."
         },
         {
           "id": "optimization",
+          "tag": "Hores alliberades",
+          "summary": "Automatitzem factures, albarans, comandes i fluxos repetitius connectats al teu ERP.",
           "title": "Automatització intel·ligent",
           "text": "Implementem sistemes d'IA que automatitzen processos repetitius i administratius, reduint errors i alliberant temps valuós per al teu equip.\nD'aquesta manera, el personal pot centrar-se en tasques de més valor estratègic, com la innovació o la relació amb clients. Un exemple seria l'automatització de la gestió de factures o del processament de comandes, que pot reduir dràsticament els temps de resposta i augmentar la productivitat."
         }
       ]
     },
-    "different": {
-      "title": "Què fa diferent NDXai",
+    "sectors": {
+      "eyebrow": "ON APLIQUEM LA IA",
+      "title": "Dissenyat per a entorns reals, no laboratoris",
+      "cta": "Parlem del teu cas",
+      "painLabel": "Repte",
+      "solutionLabel": "Solució NDXai",
       "items": [
         {
-          "title": "Equip local a Vic, amb tracte presencial",
-          "text": "Som a Vic (Osona) i podem anar a la planta, parlar amb els operaris i veure el procés en persona. El client tracta directament amb les persones que construeixen la solució, sense intermediaris comercials."
+          "id": "manufacturing",
+          "tab": "Indústria i planta",
+          "title": "Maquinària crítica i línies automatitzades",
+          "pain": "Aturades imprevistes, manteniment reactiu i colls d'ampolla difícils de mesurar a planta.",
+          "solution": "Connectem sensors, PLC i històrics per anticipar avaries i simular escenaris de producció abans d'executar canvis.",
+          "metric": "Manteniment planificat i més OEE",
+          "services": ["predictive", "digital"]
         },
         {
-          "title": "Cinc perfils complementaris en un sol equip",
-          "text": "Reunim anàlisi de negoci, ciència de dades, enginyeria de dades, desenvolupament full stack amb IoT i arquitectura cloud i ciberseguretat. Un mateix equip cobreix el projecte de principi a fi, de les dades a la posada en producció."
+          "id": "food-pharma",
+          "tab": "Alimentari i farma",
+          "title": "Control de qualitat i traçabilitat exigent",
+          "pain": "Inspeccions manuals lentes, fatiga visual i alt cost de retirades o lots defectuosos.",
+          "solution": "Visió artificial en temps real a la mateixa línia per detectar defectes, etiquetatge incorrecte o cossos estranys.",
+          "metric": "Inspecció del 100% de la producció",
+          "services": ["vision", "analytics"]
         },
         {
-          "title": "IA a mida, no productes tancats",
-          "text": "Cada model s'entrena amb les dades i el procés de cada client, en lloc de forçar el problema perquè encaixi en una eina genèrica. La solució s'adapta a la planta, no a l'inrevés."
+          "id": "logistics",
+          "tab": "Logística i distribució",
+          "title": "Demanda variable, estocs i rutes complexes",
+          "pain": "Excés d'estoc immobilitzat, trencaments de servei en pics de demanda i planificació manual.",
+          "solution": "Models predictius de demanda i optimització d'inventaris i repartiments integrats amb el vostre ERP.",
+          "metric": "Menys estoc mort i menys retards",
+          "services": ["analytics", "optimization"]
         },
         {
-          "title": "Focus en la indústria",
-          "text": "Treballem sobre problemes de planta: avaries, qualitat, processos i dades de producció. Parlem l'idioma de manteniment, qualitat i operacions, no només el de la tecnologia."
+          "id": "smes",
+          "tab": "Pimes i operacions",
+          "title": "Càrrega administrativa i atenció repetitiva",
+          "pain": "Equips saturats picant factures, albarans, correus o responent les mateixes consultes cada dia.",
+          "solution": "Automatització documental intel·ligent i agents d'IA entrenats amb el coneixement intern de l'empresa.",
+          "metric": "Hores recuperades cada setmana",
+          "services": ["optimization", "bots"]
+        }
+      ]
+    },
+    "different": {
+      "title": "Per què treballar amb NDXai",
+      "items": [
+        {
+          "title": "Presencials a Vic i Catalunya",
+          "text": "Venim a planta, parlem amb operaris i coneixem el procés sobre el terreny, sense intermediaris comercials."
         },
         {
-          "title": "Seguretat i cloud des del disseny",
-          "text": "L'equip té experiència en serveis d'IA d'AWS i en seguretat cloud en desplegaments a gran escala a Europa i Amèrica. Les dades industrials es tracten amb criteris de ciberseguretat des del primer dia."
+          "title": "Equip multidisciplinari end-to-end",
+          "text": "Anàlisi de negoci, ciència i enginyeria de dades, full stack amb IoT, cloud i ciberseguretat sota el mateix sostre."
+        },
+        {
+          "title": "IA 100% a mida",
+          "text": "Entrenem cada model amb les teves dades i processos: la tecnologia s'adapta a la planta, mai a l'inrevés."
+        },
+        {
+          "title": "Seguretat i cloud des del dia 1",
+          "text": "Arquitectura robusta i experiència en desplegaments cloud a gran escala (AWS) protegint les teves dades industrials."
         }
       ]
     },
@@ -170,7 +256,7 @@
           "text": "Integrem la solució als teus sistemes, formem l'equip i en fem el seguiment per millorar-la."
         }
       ],
-      "channels": "Treballes directament amb l'equip tècnic que desenvolupa el teu projecte, en català, castellà o anglès."
+      "channels": ""
     },
     "facts": {
       "title": "Dades clau de NDXai",
@@ -297,8 +383,38 @@
   "contact.phoneDesc": "Truca'ns directament",
   "contact.locationDesc": "Vine a visitar-nos",
   "contact.linkedinDesc": "Connecta amb nosaltres",
-  "blog.title": "Últimes notícies",
-  "blog.subtitle": "Mantén-te informat sobre les novetats en IA industrial",
+  "contact.directTitle": "Canals directes",
+  "contact.booking": {
+    "eyebrow": "PRIMERA CONVERSA SENSE COMPROMÍS",
+    "title": "Sol·licita una demo o proposta",
+    "subtitle": "Explica'ns breument el repte de la teva planta o empresa i et respondrem en menys de 24 h laborables.",
+    "calendlyCta": "Reserva una trucada de 30 min",
+    "calendlyNote": "Escull dia i hora directament a Calendly",
+    "calendlyExternal": "Obrir a Calendly",
+    "calendlyPendingCta": "Proposa dia i hora per correu",
+    "calendlyPendingHint": "Reunió de diagnosi de 30 min · En línia o presencial a Vic",
+    "nameLabel": "Nom",
+    "namePlaceholder": "El teu nom",
+    "companyLabel": "Empresa",
+    "companyPlaceholder": "Nom de l'empresa",
+    "emailLabel": "Correu electrònic",
+    "emailPlaceholder": "nom@empresa.com",
+    "serviceLabel": "Àrea d'interès",
+    "serviceGeneral": "Diagnosi general / No estic segur",
+    "slotLabel": "Franja preferida (opcional)",
+    "slotPlaceholder": "Ex: Matins entre setmana, dimarts o dijous",
+    "messageLabel": "Quin repte vols resoldre?",
+    "messagePlaceholder": "Ex: Volem reduir aturades imprevistes en 4 línies d'envasat o automatitzar el control de qualitat...",
+    "submit": "Enviar proposta",
+    "sentTitle": "S'ha obert el teu client de correu",
+    "sentHint": "Si no s'ha obert automàticament, pots copiar el resum o escriure directament a",
+    "copyBtn": "Copiar resum",
+    "copiedBtn": "Copiat",
+    "emailSubject": "Sol·licitud de demo / proposta NDXai"
+  },
+  "blog.title": "Actualitat en IA industrial",
+  "blog.subtitle": "Selecció d'articles clau sobre aplicacions reals de la IA a la indústria",
+  "blog.tags": ["Logística 4.0", "Manteniment", "Visió artificial"],
   "blog.readMore": "Llegeix més",
   "blog.linkedin": "Segueix-nos a LinkedIn",
   "footer.tagline": "Transformant la indústria amb IA",
@@ -317,9 +433,14 @@
   "notFound.title": "404",
   "notFound.message": "Vaja! Pàgina no trobada",
   "notFound.backHome": "Torna a l'inici",
-  "chatbot.title": "Assistent IA NdxAI",
+  "chatbot.title": "Assistent IA NDXai",
   "chatbot.subtitle": "En línia",
+  "chatbot.launcher": "Pregunta a la IA",
   "chatbot.welcome": "Hola! Sóc l'assistent virtual de Neural Dynamics AI. Com et puc ajudar avui? Pots preguntar-me sobre els nostres serveis d'IA industrial o com podem ajudar al teu negoci.",
+  "chatbot.prompts": [
+    "Quins serveis d'IA industrial oferiu?",
+    "Com podem començar una diagnosi?"
+  ],
   "chatbot.placeholder": "Escriu el teu missatge...",
   "chatbot.error": "Ho sento, hi ha hagut un error. Si us plau, torna-ho a intentar."
 }

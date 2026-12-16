@@ -14,11 +14,43 @@
   "nav.about": "Quiénes somos",
   "nav.contact": "Contacto",
   "nav.blog": "Blog",
+  "nav.demo": "Pedir demo",
+  "hero.badge": "VIC · BARCELONA · IA INDUSTRIAL A MEDIDA",
   "hero.title": "Transformamos la industria con",
   "hero.titleHighlight": "Inteligencia Artificial",
   "hero.subtitle": "En Neural Dynamics AI desarrollamos soluciones de IA personalizadas que optimizan procesos industriales, aumentan la eficiencia y reducen los costes operativos.",
   "hero.cta": "Solicita una demo",
   "hero.ctaSecondary": "Ver servicios",
+  "hero.console": {
+    "live": "SIMULACIÓN EN VIVO",
+    "predictive": {
+      "tab": "Predictivo",
+      "title": "Monitorización de vibración · Motor M-04",
+      "status": "Anomalía detectada",
+      "metric1Label": "Antelación avería",
+      "metric1Value": "+72 h",
+      "metric2Label": "Confianza modelo",
+      "metric2Value": "98.4%"
+    },
+    "vision": {
+      "tab": "Visión IA",
+      "title": "Inspección óptica · Línea calidad #2",
+      "status": "Defecto aislado",
+      "metric1Label": "Tiempo inferencia",
+      "metric1Value": "12 ms",
+      "metric2Label": "Precisión pieza",
+      "metric2Value": "99.6%"
+    },
+    "digital": {
+      "tab": "Gemelo digital",
+      "title": "Simulación de planta · Flujo producción",
+      "status": "Escenario óptimo",
+      "metric1Label": "Mejora OEE",
+      "metric1Value": "+14.2%",
+      "metric2Label": "Paradas prueba",
+      "metric2Value": "0"
+    }
+  },
   "aboutPage": {
     "eyebrow": "Sobre NDXai",
     "title": "¿Qué es NDXai?",
@@ -27,8 +59,8 @@
     "ctaSecondary": "Ver datos clave",
     "highlights": [
       {
-        "value": "5",
-        "label": "especialistas en IA, datos y cloud"
+        "value": "100%",
+        "label": "IA a medida para cada proceso"
       },
       {
         "value": "6",
@@ -40,65 +72,119 @@
       }
     ],
     "what": {
-      "title": "Qué hace NDXai",
+      "title": "Soluciones de IA a medida para tu operativa",
+      "subtitle": "Cada proyecto se entrena con tus datos y se integra en tus sistemas. Elige un área para ver casos y enfoque.",
       "showMore": "Ver más",
       "showLess": "Ver menos",
-      "pageLink": "Página del servicio",
+      "pageLink": "Explorar solución",
       "items": [
         {
           "id": "predictive",
+          "tag": "Menos paradas",
+          "summary": "Detectamos anomalías en vibración, temperatura o consumo antes de que una máquina falle.",
           "title": "Mantenimiento predictivo",
           "text": "Cada parada por avería es una pérdida irrecuperable de tiempo y recursos. Con sistemas basados en datos históricos y modelos de IA, anticipamos fallos antes de que ocurran, permitiendo planificar las intervenciones técnicas con antelación. Esto reduce los costes de mantenimiento y evita interrupciones inesperadas en la producción.\nPor ejemplo, en una planta industrial, el sistema puede detectar patrones anómalos en la vibración de un motor o en la temperatura de una bomba, avisando al equipo técnico antes de que se produzca una avería grave."
         },
         {
           "id": "vision",
+          "tag": "Calidad 100%",
+          "summary": "Inspección automática en línea para detectar microdefectos y evitar lotes rechazados.",
           "title": "Visión artificial",
           "text": "Los modelos de visión por computador inspeccionan productos con una precisión superior a la humana. Mediante redes neuronales profundas, detectamos defectos microscópicos o irregularidades en líneas de producción, asegurando estándares de calidad consistentes y reduciendo el rechazo de productos.\nEsto es especialmente útil en sectores como el farmacéutico o el alimentario, donde la detección automática de defectos puede evitar lotes defectuosos y mejorar la trazabilidad de los productos."
         },
         {
           "id": "digital",
+          "tag": "Cero riesgo",
+          "summary": "Simula cambios de línea, parámetros o capacidad antes de tocar la planta real.",
           "title": "Gemelo digital",
           "text": "Los gemelos digitales son réplicas virtuales exactas de tus operaciones físicas. Permiten simular cambios en procesos, probar mejoras o predecir resultados sin detener la producción.\nEsta tecnología ayuda a reducir riesgos y acelera la innovación: por ejemplo, una fábrica puede probar virtualmente una nueva configuración de máquinas o un cambio en el flujo de trabajo antes de implementarlo realmente, ahorrando tiempo y costes."
         },
         {
           "id": "bots",
+          "tag": "Respuesta 24/7",
+          "summary": "Agentes conectados a tus manuales, ERP o web para responder a clientes y equipo al instante.",
           "title": "Bots y agentes de IA",
           "text": "Desarrollamos bots y agentes de IA adaptados a diferentes necesidades: integración en webs o apps, agentes para consultar información interna o para ofrecer soporte a clientes.\nEstos sistemas automatizan tareas repetitivas, ofrecen respuestas inmediatas y mejoran la experiencia del usuario. Por ejemplo, un bot de atención al cliente puede resolver dudas frecuentes sobre pedidos o facturación, mientras que un agente interno puede ayudar al equipo a encontrar documentos o datos de forma instantánea."
         },
         {
           "id": "analytics",
+          "tag": "Decisiones con datos",
+          "summary": "Modelos de previsión de demanda, inventarios, rutas y márgenes a partir de tus históricos.",
           "title": "Analítica avanzada",
           "text": "Convertimos los datos de tu empresa en una ventaja competitiva mediante técnicas de Inteligencia Artificial y Aprendizaje Automático. Creamos modelos que permiten prever ventas, optimizar la gestión de inventarios, segmentar clientes o definir precios dinámicos.\nEsto permite tomar decisiones más informadas y mejorar la eficiencia empresarial. Por ejemplo, un comercio puede ajustar sus promociones según la demanda prevista o una empresa logística puede optimizar las rutas de reparto."
         },
         {
           "id": "optimization",
+          "tag": "Horas liberadas",
+          "summary": "Automatizamos facturas, albaranes, pedidos y flujos repetitivos conectados a tu ERP.",
           "title": "Automatización inteligente",
           "text": "Implementamos sistemas de IA que automatizan procesos repetitivos y administrativos, reduciendo errores y liberando tiempo valioso para tu equipo.\nDe esta manera, el personal puede centrarse en tareas de mayor valor estratégico, como la innovación o la relación con los clientes. Un ejemplo sería la automatización de la gestión de facturas o del procesamiento de pedidos, que puede reducir drásticamente los tiempos de respuesta y aumentar la productividad."
         }
       ]
     },
-    "different": {
-      "title": "Qué hace diferente a NDXai",
+    "sectors": {
+      "eyebrow": "DÓNDE APLICAMOS LA IA",
+      "title": "Diseñado para entornos reales, no laboratorios",
+      "cta": "Hablemos de tu caso",
+      "painLabel": "Reto",
+      "solutionLabel": "Solución NDXai",
       "items": [
         {
-          "title": "Equipo local en Vic, con trato presencial",
-          "text": "Estamos en Vic (Osona) y podemos ir a la planta, hablar con los operarios y ver el proceso en persona. El cliente trata directamente con las personas que construyen la solución, sin intermediarios comerciales."
+          "id": "manufacturing",
+          "tab": "Industria y planta",
+          "title": "Maquinaria crítica y líneas automatizadas",
+          "pain": "Paradas imprevistas, mantenimiento reactivo y cuellos de botella difíciles de medir en planta.",
+          "solution": "Conectamos sensores, PLC e históricos para anticipar averías y simular escenarios de producción antes de aplicar cambios.",
+          "metric": "Mantenimiento planificado y mayor OEE",
+          "services": ["predictive", "digital"]
         },
         {
-          "title": "Cinco perfiles complementarios en un solo equipo",
-          "text": "Reunimos análisis de negocio, ciencia de datos, ingeniería de datos, desarrollo full stack con IoT y arquitectura cloud y ciberseguridad. Un mismo equipo cubre el proyecto de principio a fin, de los datos a la puesta en producción."
+          "id": "food-pharma",
+          "tab": "Alimentario y farma",
+          "title": "Control de calidad y trazabilidad exigente",
+          "pain": "Inspecciones manuales lentas, fatiga visual y alto coste de retiradas o lotes defectuosos.",
+          "solution": "Visión artificial en tiempo real en línea para detectar defectos, etiquetado incorrecto o cuerpos extraños.",
+          "metric": "Inspección del 100% de la producción",
+          "services": ["vision", "analytics"]
         },
         {
-          "title": "IA a medida, no productos cerrados",
-          "text": "Cada modelo se entrena con los datos y el proceso de cada cliente, en lugar de forzar el problema para que encaje en una herramienta genérica. La solución se adapta a la planta, no al revés."
+          "id": "logistics",
+          "tab": "Logística y distribución",
+          "title": "Demanda variable, stock y rutas complejas",
+          "pain": "Exceso de stock inmovilizado, roturas en picos de demanda y planificación manual.",
+          "solution": "Modelos predictivos de demanda y optimización de inventarios y repartos integrados con tu ERP.",
+          "metric": "Menos stock parado y menos retrasos",
+          "services": ["analytics", "optimization"]
         },
         {
-          "title": "Foco en la industria",
-          "text": "Trabajamos sobre problemas de planta: averías, calidad, procesos y datos de producción. Hablamos el idioma de mantenimiento, calidad y operaciones, no solo el de la tecnología."
+          "id": "smes",
+          "tab": "Pymes y operaciones",
+          "title": "Carga administrativa y atención repetitiva",
+          "pain": "Equipos saturados picando facturas, albaranes, correos o respondiendo siempre las mismas consultas.",
+          "solution": "Automatización documental inteligente y agentes de IA entrenados con el conocimiento interno de tu empresa.",
+          "metric": "Horas recuperadas cada semana",
+          "services": ["optimization", "bots"]
+        }
+      ]
+    },
+    "different": {
+      "title": "Por qué trabajar con NDXai",
+      "items": [
+        {
+          "title": "Presenciales en Vic y Cataluña",
+          "text": "Vamos a planta, hablamos con operarios y conocemos el proceso en persona, sin intermediarios comerciales."
         },
         {
-          "title": "Seguridad y cloud desde el diseño",
-          "text": "El equipo tiene experiencia en servicios de IA de AWS y en seguridad cloud en despliegues a gran escala en Europa y América. Los datos industriales se tratan con criterios de ciberseguridad desde el primer día."
+          "title": "Equipo multidisciplinar end-to-end",
+          "text": "Análisis de negocio, ciencia e ingeniería de datos, full stack con IoT, cloud y ciberseguridad bajo un mismo techo."
+        },
+        {
+          "title": "IA 100% a medida",
+          "text": "Entrenamos cada modelo con tus datos y procesos: la tecnología se adapta a la planta, nunca al revés."
+        },
+        {
+          "title": "Seguridad y cloud desde el día 1",
+          "text": "Arquitectura robusta y experiencia en despliegues cloud a gran escala (AWS) protegiendo tus datos industriales."
         }
       ]
     },
@@ -170,7 +256,7 @@
           "text": "Integramos la solución en tus sistemas, formamos al equipo y hacemos seguimiento para mejorarla."
         }
       ],
-      "channels": "Trabajas directamente con el equipo técnico que desarrolla tu proyecto, en catalán, castellano o inglés."
+      "channels": ""
     },
     "facts": {
       "title": "Datos clave de NDXai",
@@ -297,8 +383,38 @@
   "contact.phoneDesc": "Llámanos directamente",
   "contact.locationDesc": "Ven a visitarnos",
   "contact.linkedinDesc": "Conecta con nosotros",
-  "blog.title": "Últimas noticias",
-  "blog.subtitle": "Mantente informado sobre las novedades en IA industrial",
+  "contact.directTitle": "Canales directos",
+  "contact.booking": {
+    "eyebrow": "PRIMERA CONVERSACIÓN SIN COMPROMISO",
+    "title": "Solicita una demo o propuesta",
+    "subtitle": "Cuéntanos brevemente el reto de tu planta o empresa y te responderemos en menos de 24 h laborables.",
+    "calendlyCta": "Reserva una llamada de 30 min",
+    "calendlyNote": "Elige día y hora directamente en Calendly",
+    "calendlyExternal": "Abrir en Calendly",
+    "calendlyPendingCta": "Propón día y hora por correo",
+    "calendlyPendingHint": "Reunión de diagnóstico de 30 min · Online o presencial en Vic",
+    "nameLabel": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "companyLabel": "Empresa",
+    "companyPlaceholder": "Nombre de la empresa",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "nombre@empresa.com",
+    "serviceLabel": "Área de interés",
+    "serviceGeneral": "Diagnóstico general / Aún por definir",
+    "slotLabel": "Franja preferida (opcional)",
+    "slotPlaceholder": "Ej: Mañanas entre semana, martes o jueves",
+    "messageLabel": "¿Qué reto quieres resolver?",
+    "messagePlaceholder": "Ej: Queremos reducir paradas imprevistas en 4 líneas de envasado o automatizar el control de calidad...",
+    "submit": "Enviar propuesta",
+    "sentTitle": "Se ha abierto tu cliente de correo",
+    "sentHint": "Si no se ha abierto automáticamente, puedes copiar el resumen o escribir directamente a",
+    "copyBtn": "Copiar resumen",
+    "copiedBtn": "Copiado",
+    "emailSubject": "Solicitud de demo / propuesta NDXai"
+  },
+  "blog.title": "Actualidad en IA industrial",
+  "blog.subtitle": "Selección de artículos clave sobre aplicaciones reales de la IA en la industria",
+  "blog.tags": ["Logística 4.0", "Mantenimiento", "Visión artificial"],
   "blog.readMore": "Leer más",
   "blog.linkedin": "Síguenos en LinkedIn",
   "footer.tagline": "Transformando la industria con IA",
@@ -317,9 +433,14 @@
   "notFound.title": "404",
   "notFound.message": "¡Vaya! Página no encontrada",
   "notFound.backHome": "Volver al inicio",
-  "chatbot.title": "Asistente IA NdxAI",
+  "chatbot.title": "Asistente IA NDXai",
   "chatbot.subtitle": "En línea",
+  "chatbot.launcher": "Pregunta a la IA",
   "chatbot.welcome": "¡Hola! Soy el asistente virtual de Neural Dynamics AI. ¿Cómo puedo ayudarte hoy? Puedes preguntarme sobre nuestros servicios de IA industrial o cómo podemos ayudar a tu negocio.",
+  "chatbot.prompts": [
+    "¿Qué servicios de IA industrial ofrecéis?",
+    "¿Cómo empezamos un diagnóstico?"
+  ],
   "chatbot.placeholder": "Escribe tu mensaje...",
   "chatbot.error": "Lo siento, ha ocurrido un error. Por favor, inténtalo de nuevo."
 }

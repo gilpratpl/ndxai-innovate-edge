@@ -29,7 +29,7 @@ const CookieBanner = () => {
       role="dialog"
       aria-live="polite"
       aria-label={t('cookies.title')}
-      className="fixed inset-x-0 bottom-0 z-[60] p-4 sm:inset-x-auto sm:left-6 sm:bottom-6 sm:max-w-md sm:p-0"
+      className="fixed inset-x-0 bottom-24 z-[60] px-4 sm:inset-x-auto sm:left-6 sm:bottom-6 sm:max-w-md sm:px-0"
     >
       <div className="rounded-2xl border border-border bg-card p-5 shadow-2xl">
         <p className="font-semibold text-foreground mb-2">{t('cookies.title')}</p>

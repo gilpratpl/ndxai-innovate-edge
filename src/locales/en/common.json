@@ -14,11 +14,43 @@
   "nav.about": "About us",
   "nav.contact": "Contact",
   "nav.blog": "Blog",
+  "nav.demo": "Book demo",
+  "hero.badge": "VIC · BARCELONA · CUSTOM INDUSTRIAL AI",
   "hero.title": "Transforming industry with",
   "hero.titleHighlight": "Artificial Intelligence",
   "hero.subtitle": "At Neural Dynamics AI, we develop custom AI solutions that optimize industrial processes, increase efficiency, and reduce operational costs.",
   "hero.cta": "Request a demo",
   "hero.ctaSecondary": "View services",
+  "hero.console": {
+    "live": "LIVE SIMULATION",
+    "predictive": {
+      "tab": "Predictive",
+      "title": "Vibration monitoring · Motor M-04",
+      "status": "Anomaly detected",
+      "metric1Label": "Lead time",
+      "metric1Value": "+72 h",
+      "metric2Label": "Model confidence",
+      "metric2Value": "98.4%"
+    },
+    "vision": {
+      "tab": "Vision AI",
+      "title": "Optical inspection · Quality line #2",
+      "status": "Defect isolated",
+      "metric1Label": "Inference time",
+      "metric1Value": "12 ms",
+      "metric2Label": "Part precision",
+      "metric2Value": "99.6%"
+    },
+    "digital": {
+      "tab": "Digital twin",
+      "title": "Plant simulation · Production flow",
+      "status": "Optimal scenario",
+      "metric1Label": "OEE uplift",
+      "metric1Value": "+14.2%",
+      "metric2Label": "Test stoppages",
+      "metric2Value": "0"
+    }
+  },
   "aboutPage": {
     "eyebrow": "About NDXai",
     "title": "What is NDXai?",
@@ -27,8 +59,8 @@
     "ctaSecondary": "See key facts",
     "highlights": [
       {
-        "value": "5",
-        "label": "specialists in AI, data and cloud"
+        "value": "100%",
+        "label": "custom AI for every plant"
       },
       {
         "value": "6",
@@ -40,65 +72,119 @@
       }
     ],
     "what": {
-      "title": "What NDXai does",
+      "title": "Custom AI solutions built for operations",
+      "subtitle": "Every system is trained on your data and integrated into your workflows. Pick an area to see use cases and approach.",
       "showMore": "Read more",
       "showLess": "Read less",
-      "pageLink": "Service page",
+      "pageLink": "Explore solution",
       "items": [
         {
           "id": "predictive",
+          "tag": "Less downtime",
+          "summary": "Detect abnormal vibration, temperature, or load patterns before critical machinery fails.",
           "title": "Predictive maintenance",
           "text": "Every breakdown stop is an irrecoverable loss of time and resources. Using systems based on historical data and AI models, we anticipate failures before they occur, allowing technical interventions to be planned in advance. This reduces maintenance costs and prevents unexpected production interruptions.\nFor example, in an industrial plant, the system can detect abnormal patterns in a motor's vibration or a pump's temperature, alerting the technical team before a serious failure happens."
         },
         {
           "id": "vision",
+          "tag": "100% inspection",
+          "summary": "Real-time inline optical inspection to catch microscopic defects and prevent batch rejects.",
           "title": "Computer vision",
           "text": "Computer vision models inspect products with precision beyond human capability. Through deep neural networks, we detect microscopic defects or irregularities in production lines, ensuring consistent quality standards and reducing product rejection.\nThis is especially useful in sectors such as pharmaceuticals or food processing, where automatic defect detection can prevent defective batches and improve product traceability."
         },
         {
           "id": "digital",
+          "tag": "Zero risk",
+          "summary": "Simulate line changes, parameters, and capacity before touching the live shop floor.",
           "title": "Digital twin",
           "text": "Digital twins are exact virtual replicas of your physical operations. They allow you to simulate process changes, test improvements, or predict outcomes without halting production.\nThis technology helps reduce risks and accelerates innovation: for example, a factory can virtually test a new machine configuration or workflow change before implementing it in real life, saving time and costs."
         },
         {
           "id": "bots",
+          "tag": "24/7 response",
+          "summary": "AI agents connected to your manuals, ERP, or website to assist teams and customers instantly.",
           "title": "AI bots and agents",
           "text": "We develop AI bots and agents tailored to different needs: website or app integration, agents for internal information queries, or customer support.\nThese systems automate repetitive tasks, provide instant responses, and enhance user experience. For example, a customer service bot can resolve common inquiries about orders or billing, while an internal agent can help teams find documents or data instantly."
         },
         {
           "id": "analytics",
+          "tag": "Data-driven",
+          "summary": "Forecast demand, optimize inventory, routes, and margins directly from historical data.",
           "title": "Advanced analytics",
           "text": "We turn your company's data into a competitive advantage through Artificial Intelligence and Machine Learning techniques. We create models that forecast sales, optimize inventory management, segment customers, or define dynamic pricing.\nThis enables better-informed decision-making and improves business efficiency. For example, a retailer can adjust promotions based on predicted demand, or a logistics company can optimize delivery routes."
         },
         {
           "id": "optimization",
+          "tag": "Hours saved",
+          "summary": "Automate invoices, delivery notes, orders, and repetitive back-office flows synced with your ERP.",
           "title": "Intelligent automation",
           "text": "We implement AI systems that automate repetitive and administrative processes, reducing errors and freeing up valuable time for your team.\nThis allows staff to focus on higher-value strategic tasks such as innovation or customer relations. For instance, automating invoice management or order processing can drastically reduce response times and increase productivity."
         }
       ]
     },
-    "different": {
-      "title": "What makes NDXai different",
+    "sectors": {
+      "eyebrow": "WHERE WE DEPLOY AI",
+      "title": "Engineered for real plants, not labs",
+      "cta": "Discuss your case",
+      "painLabel": "Challenge",
+      "solutionLabel": "NDXai solution",
       "items": [
         {
-          "title": "A local team in Vic that works on site",
-          "text": "We are based in Vic (Osona) and can visit the plant, talk to operators and see the process in person. Clients deal directly with the people who build the solution, with no sales layer in between."
+          "id": "manufacturing",
+          "tab": "Manufacturing",
+          "title": "Critical machinery & automated lines",
+          "pain": "Unplanned stops, reactive maintenance, and hard-to-measure bottlenecks on the shop floor.",
+          "solution": "We connect sensors, PLCs, and historical logs to predict failures and simulate production scenarios safely.",
+          "metric": "Planned maintenance & higher OEE",
+          "services": ["predictive", "digital"]
         },
         {
-          "title": "Five complementary profiles in one team",
-          "text": "We combine business analysis, data science, data engineering, full-stack development with IoT, and cloud architecture and cybersecurity. One team covers the whole project, from the data to production."
+          "id": "food-pharma",
+          "tab": "Food & Pharma",
+          "title": "Strict quality control & traceability",
+          "pain": "Slow manual checks, visual fatigue, and costly batch recalls or defects.",
+          "solution": "Real-time inline computer vision detecting defects, mislabeling, or foreign objects at line speed.",
+          "metric": "100% production inspection",
+          "services": ["vision", "analytics"]
         },
         {
-          "title": "Custom AI, not off-the-shelf products",
-          "text": "Every model is trained on each client's own data and process, instead of forcing the problem to fit a generic tool. The solution adapts to the plant, not the other way round."
+          "id": "logistics",
+          "tab": "Logistics",
+          "title": "Variable demand, stock & complex routes",
+          "pain": "Excess tied-up inventory, stockouts during demand spikes, and manual route planning.",
+          "solution": "Demand forecasting models and inventory/route optimization integrated straight into your ERP.",
+          "metric": "Less dead stock & fewer delays",
+          "services": ["analytics", "optimization"]
         },
         {
-          "title": "Focused on industry",
-          "text": "We work on shop-floor problems: breakdowns, quality, processes and production data. We speak the language of maintenance, quality and operations, not just technology."
+          "id": "smes",
+          "tab": "SMEs & Ops",
+          "title": "Admin overload & repetitive support",
+          "pain": "Teams buried in invoices, delivery notes, emails, or answering the same questions every day.",
+          "solution": "Intelligent document automation and AI agents grounded in your company's own knowledge base.",
+          "metric": "Hours reclaimed every week",
+          "services": ["optimization", "bots"]
+        }
+      ]
+    },
+    "different": {
+      "title": "Why work with NDXai",
+      "items": [
+        {
+          "title": "On-site from Vic & Barcelona",
+          "text": "We visit your plant, talk directly with operators, and understand the process first-hand—no sales layers."
         },
         {
-          "title": "Security and cloud by design",
-          "text": "The team has experience with AWS AI services and cloud security in large-scale deployments across Europe and the Americas. Industrial data is handled with cybersecurity in mind from day one."
+          "title": "End-to-end multidisciplinary team",
+          "text": "Business analysis, data science and engineering, full-stack IoT, cloud, and cybersecurity under one roof."
+        },
+        {
+          "title": "100% custom AI",
+          "text": "Every model is built around your own data and workflows: technology adapts to the plant, never the reverse."
+        },
+        {
+          "title": "Cloud & security from day one",
+          "text": "Production-grade architecture with large-scale AWS cloud security experience protecting industrial data."
         }
       ]
     },
@@ -170,7 +256,7 @@
           "text": "We integrate the solution into your systems, train your team and keep improving it over time."
         }
       ],
-      "channels": "You work directly with the technical team building your project, in Catalan, Spanish or English."
+      "channels": ""
     },
     "facts": {
       "title": "NDXai key facts",
@@ -297,8 +383,38 @@
   "contact.phoneDesc": "Call us directly",
   "contact.locationDesc": "Visit us",
   "contact.linkedinDesc": "Connect with us",
-  "blog.title": "Latest news",
-  "blog.subtitle": "Stay informed on industrial AI trends and innovations",
+  "contact.directTitle": "Direct channels",
+  "contact.booking": {
+    "eyebrow": "NO-OBLIGATION FIRST CONVERSATION",
+    "title": "Request a demo or proposal",
+    "subtitle": "Tell us briefly about your plant or business challenge and we will reply within one working day.",
+    "calendlyCta": "Book a 30-min call",
+    "calendlyNote": "Pick a date and time directly on Calendly",
+    "calendlyExternal": "Open in Calendly",
+    "calendlyPendingCta": "Propose a time by email",
+    "calendlyPendingHint": "30-min assessment call · Online or on-site in Vic",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "companyLabel": "Company",
+    "companyPlaceholder": "Company name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "name@company.com",
+    "serviceLabel": "Area of interest",
+    "serviceGeneral": "General assessment / Not sure yet",
+    "slotLabel": "Preferred time slot (optional)",
+    "slotPlaceholder": "e.g. Weekday mornings, Tuesday or Thursday",
+    "messageLabel": "What challenge are you looking to solve?",
+    "messagePlaceholder": "e.g. Reduce unplanned downtime on packaging lines or automate visual quality inspection...",
+    "submit": "Send inquiry",
+    "sentTitle": "Your email client has opened",
+    "sentHint": "If it didn't open automatically, copy the summary below or email us directly at",
+    "copyBtn": "Copy summary",
+    "copiedBtn": "Copied",
+    "emailSubject": "NDXai demo / proposal request"
+  },
+  "blog.title": "Industrial AI insights",
+  "blog.subtitle": "Curated reading on practical AI deployments across manufacturing and logistics",
+  "blog.tags": ["Logistics 4.0", "Maintenance", "Computer Vision"],
   "blog.readMore": "Read more",
   "blog.linkedin": "Follow us on LinkedIn",
   "footer.tagline": "Transforming industry with AI",
@@ -317,9 +433,14 @@
   "notFound.title": "404",
   "notFound.message": "Oops! Page not found",
   "notFound.backHome": "Return to Home",
-  "chatbot.title": "NdxAI AI Assistant",
+  "chatbot.title": "NDXai AI Assistant",
   "chatbot.subtitle": "Online",
+  "chatbot.launcher": "Ask NDXai AI",
   "chatbot.welcome": "Hello! I'm the Neural Dynamics AI virtual assistant. How can I help you today? You can ask me about our industrial AI services or how we can help your business.",
+  "chatbot.prompts": [
+    "What industrial AI services do you offer?",
+    "How does an initial assessment work?"
+  ],
   "chatbot.placeholder": "Type your message...",
   "chatbot.error": "Sorry, an error occurred. Please try again."
 }

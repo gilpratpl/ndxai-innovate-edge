@@ -4,7 +4,6 @@ import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Contact from '@/components/Contact';
-import Blog from '@/components/Blog';
 import Footer from '@/components/Footer';
 import ChatBot from '@/components/ChatBotWithBackend';
 import NotFound from './NotFound';
@@ -28,7 +27,6 @@ const Index = () => {
         <Hero />
         <About />
         <Contact />
-        <Blog />
       </main>
       <Footer />
       <ChatBot />
