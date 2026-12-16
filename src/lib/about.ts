@@ -18,6 +18,17 @@ export interface AboutSectorItem {
   metric: string;
   services: string[];
 }
+export interface AboutCaseStudy {
+  id: string;
+  sector: string;
+  badge: string;
+  title: string;
+  challenge: string;
+  solution: string;
+  outcome: string;
+  tags: string[];
+  serviceId: string;
+}
 export interface AboutMember { name: string; role: string; bio: string; linkedin?: string }
 export interface AboutFactRow { key: string; label: string; value: string; href?: string }
 export interface AboutFaqItem { q: string; a: string }
@@ -46,6 +57,15 @@ export interface AboutContent {
     items: AboutSectorItem[];
   };
   different: { title: string; items: AboutItem[] };
+  cases?: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    challengeLabel: string;
+    solutionLabel: string;
+    outcomeLabel: string;
+    items: AboutCaseStudy[];
+  };
   who: { title: string; items: string[] };
   team: { title: string; story: string; composition: string; linkedinLabel: string; members: AboutMember[] };
   how: { title: string; steps: AboutItem[]; channels: string };
@@ -55,6 +75,7 @@ export interface AboutContent {
 
 export const ABOUT_SECTION_IDS = {
   what: 'about-what',
+  cases: 'cases',
   different: 'about-different',
   who: 'about-who',
   team: 'about-team',
@@ -83,6 +104,15 @@ export function renderAboutStaticHtml(c: AboutContent, serviceHref?: (id: string
   for (const s of c.what.items) {
     parts.push(serviceHref ? `<h3><a href="${esc(serviceHref(s.id))}">${esc(s.title)}</a></h3>` : `<h3>${esc(s.title)}</h3>`);
     if (s.summary) parts.push(`<p>${esc(s.summary)}</p>`);
+  }
+
+  if (c.cases) {
+    parts.push(`<h2 id="${id.cases}">${esc(c.cases.title)}</h2>`);
+    parts.push(`<p>${esc(c.cases.subtitle)}</p>`);
+    for (const cs of c.cases.items) {
+      parts.push(`<h3>${esc(cs.title)} (${esc(cs.sector)})</h3>`);
+      parts.push(`<p>${esc(cs.challenge)} ${esc(cs.solution)} ${esc(cs.outcome)}</p>`);
+    }
   }
 
   if (c.sectors) {

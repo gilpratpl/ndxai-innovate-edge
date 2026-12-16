@@ -188,6 +188,49 @@
         }
       ]
     },
+    "cases": {
+      "eyebrow": "REAL EXPERIENCE · ANONYMIZED CASES",
+      "title": "Examples of projects in production and pilot",
+      "subtitle": "Out of respect for client confidentiality we share anonymized examples focused on technical architecture and operational impact.",
+      "challengeLabel": "Challenge",
+      "solutionLabel": "Deployed solution",
+      "outcomeLabel": "Impact",
+      "items": [
+        {
+          "id": "energy-hvac",
+          "sector": "Industrial HVAC & Air Handling",
+          "badge": "Energy optimization",
+          "title": "AI-driven energy optimization system",
+          "challenge": "Air-handling units consuming heavily during peak electricity hours under 6-period tariffs, strongly affected by outdoor weather and building thermal inertia.",
+          "solution": "Predictive thermal model and MPC optimizer on AWS combining hourly weather forecasts and electricity tariffs every 15 minutes, validated in shadow mode under strict comfort bounds.",
+          "outcome": "Automated load shifting into off-peak tariff periods, peak demand control, and transparent explainability without compromising comfort.",
+          "tags": ["MPC", "AWS", "Multi-period tariffs"],
+          "serviceId": "optimization"
+        },
+        {
+          "id": "anomaly-iot",
+          "sector": "Connected Industrial Machinery (IoT)",
+          "badge": "Predictive maintenance",
+          "title": "Explainable anomaly detection on live telemetry",
+          "challenge": "Hundreds of thousands of sensor readings (airflow, pressure, temperature, humidity) with duplicates, telemetry gaps, and noisy alarms.",
+          "solution": "Automated time-series cleaning pipeline and per-machine Isolation Forest models with persistence rules and SHAP explainability pinpointing drifting sensors.",
+          "outcome": "Clean, prioritized alerts for maintenance teams—eliminating false positives and separating normal regime changes from real faults.",
+          "tags": ["Isolation Forest", "SHAP", "IoT"],
+          "serviceId": "predictive"
+        },
+        {
+          "id": "vision-ops",
+          "sector": "Food Manufacturing & Distribution",
+          "badge": "Quality & operations",
+          "title": "Automated inspection & ERP-integrated forecasting",
+          "challenge": "Manual visual inspection subject to fatigue on fast lines, alongside manual stock planning and repetitive document handling.",
+          "solution": "Inline computer vision models for defect detection paired with demand forecasting models connected directly into ERP workflows.",
+          "outcome": "Full batch traceability, fewer customer rejects, and tighter weekly purchasing and production planning.",
+          "tags": ["Vision AI", "Forecasting", "ERP"],
+          "serviceId": "vision"
+        }
+      ]
+    },
     "who": {
       "title": "Who works with NDXai",
       "items": [
@@ -208,31 +251,31 @@
           "name": "Sergi Masó",
           "role": "Data Analyst",
           "bio": "Specialises in analysing business challenges and turning them into practical solutions. He applies AI to real problems, bridging technology and business.",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/sergimasoorriols/"
         },
         {
           "name": "Iker Reina",
           "role": "Cybersecurity & Cloud Infrastructure Architect",
           "bio": "Cloud security and AI specialist with international experience who has led large-scale deployments in Europe and the Americas. Expert in AWS AI services and security solutions.",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/iker-reina/"
         },
         {
           "name": "Gil Prat",
           "role": "Full Stack Engineer",
           "bio": "Builds end-to-end solutions spanning back end, front end and databases. He has experience integrating IoT technology and leading technical teams.",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/gil-prat-pladevall-8b87a3157/"
         },
         {
           "name": "Mariona Forcada",
           "role": "Data Engineer",
           "bio": "Expert in data management and architecture, specialising in building ETL pipelines and optimising databases. She combines advanced data engineering with delivering AI projects.",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/mariona-forcada-romeu-109278162/"
         },
         {
           "name": "Carlo Manzo",
           "role": "Data Scientist",
           "bio": "Applies artificial intelligence to extract insight from complex data. He is passionate about bridging scientific research and real-world, scalable applications.",
-          "linkedin": ""
+          "linkedin": "https://www.linkedin.com/in/carlo-manzo-7776a150/"
         }
       ]
     },

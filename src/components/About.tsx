@@ -145,7 +145,92 @@ const About = () => {
         </div>
       </section>
 
-      {/* 2. Sectors interactius + 4 pilars diferencials (un únic bloc fosc compacte i dinàmic) */}
+      {/* 2. Casos d'èxit anonimitzats (prova tècnica real i SEO) */}
+      {c.cases && (
+        <section className="py-20 md:py-28 bg-background border-t border-border/60">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <Reveal className="mb-12 max-w-2xl">
+              <SectionTag index="02" label={c.cases.eyebrow} />
+              <SubHeading id={IDS.cases}>{c.cases.title}</SubHeading>
+              <p className="mt-3 text-base md:text-lg text-muted-foreground leading-relaxed">
+                {c.cases.subtitle}
+              </p>
+            </Reveal>
+
+            <div className="grid gap-6 lg:grid-cols-3">
+              {c.cases.items.map((cs, idx) => {
+                const linkedService = serviceMap[cs.serviceId];
+                return (
+                  <Reveal key={cs.id} delayMs={idx * 70}>
+                    <article className="group h-full flex flex-col rounded-2xl border border-border/80 bg-card p-6 transition-all duration-300 hover:border-primary/50 hover:shadow-xl">
+                      <div className="flex items-center justify-between gap-2 mb-4">
+                        <span className="rounded-full border border-primary/25 bg-primary/10 px-2.5 py-0.5 font-mono text-[10px] font-medium text-primary">
+                          {cs.badge}
+                        </span>
+                        <span className="font-mono text-[11px] text-muted-foreground">
+                          CASE-0{idx + 1}
+                        </span>
+                      </div>
+
+                      <p className="font-mono text-xs text-muted-foreground mb-1.5">{cs.sector}</p>
+                      <h3 className="text-xl font-bold leading-snug mb-5 group-hover:text-primary transition-colors">
+                        {cs.title}
+                      </h3>
+
+                      <div className="space-y-3.5 text-sm flex-1">
+                        <div>
+                          <span className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
+                            {c.cases.challengeLabel}
+                          </span>
+                          <p className="text-muted-foreground leading-relaxed">{cs.challenge}</p>
+                        </div>
+
+                        <div>
+                          <span className="block font-mono text-[10px] uppercase tracking-wider text-primary mb-1">
+                            {c.cases.solutionLabel}
+                          </span>
+                          <p className="text-foreground/90 leading-relaxed">{cs.solution}</p>
+                        </div>
+
+                        <div className="rounded-xl border border-emerald-500/25 bg-emerald-500/5 p-3.5">
+                          <span className="block font-mono text-[10px] uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
+                            {c.cases.outcomeLabel}
+                          </span>
+                          <p className="text-foreground font-medium leading-relaxed">{cs.outcome}</p>
+                        </div>
+                      </div>
+
+                      <div className="mt-5 pt-4 border-t border-border/60 flex flex-wrap items-center justify-between gap-3">
+                        <div className="flex flex-wrap gap-1.5">
+                          {cs.tags.map((tag) => (
+                            <span
+                              key={tag}
+                              className="rounded-md bg-muted px-2 py-0.5 font-mono text-[10px] text-muted-foreground"
+                            >
+                              {tag}
+                            </span>
+                          ))}
+                        </div>
+                        {linkedService && (
+                          <a
+                            href={pagePath(currentLang, { kind: 'service', id: cs.serviceId as ServiceId })}
+                            className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
+                          >
+                            {linkedService.title}
+                            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          </a>
+                        )}
+                      </div>
+                    </article>
+                  </Reveal>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 3. Sectors interactius + 4 pilars diferencials (un únic bloc fosc compacte i dinàmic) */}
       <section id="about" className="scroll-mt-20 py-20 md:py-28 bg-slate-950 text-slate-50 relative overflow-hidden">
         <div className="absolute inset-0 bg-grid-dark opacity-70" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-24 top-1/4 h-96 w-96 rounded-full bg-primary/15 blur-[120px]" aria-hidden="true" />
@@ -157,7 +242,7 @@ const About = () => {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
                 <div className="lg:col-span-5 space-y-5">
                   <div>
-                    <SectionTag index="02" label={sectors.eyebrow} dark />
+                    <SectionTag index="03" label={sectors.eyebrow} dark />
                     <SubHeading id={IDS.who} className="text-white">
                       {sectors.title}
                     </SubHeading>
@@ -270,11 +355,11 @@ const About = () => {
         </div>
       </section>
 
-      {/* 3. Com treballem (línia de progrés animada amb l'scroll) */}
+      {/* 4. Com treballem (línia de progrés animada amb l'scroll) */}
       <section ref={processRef} className="py-20 md:py-28 bg-background border-b border-border/60">
         <div className="container mx-auto px-4 max-w-6xl">
           <Reveal className="mb-12 max-w-2xl">
-            <SectionTag index="03" label="01 → 04" />
+            <SectionTag index="04" label="01 → 04" />
             <SubHeading id={IDS.how}>{c.how.title}</SubHeading>
           </Reveal>
 
@@ -319,12 +404,12 @@ const About = () => {
         </div>
       </section>
 
-      {/* 4. L'equip */}
+      {/* 5. L'equip */}
       <section className="py-20 md:py-28 bg-muted/25">
         <div className="container mx-auto px-4 max-w-6xl">
           <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12 items-end">
             <div className="lg:col-span-5">
-              <SectionTag index="04" label={t('nav.team')} />
+              <SectionTag index="05" label={t('nav.team')} />
               <SubHeading id={IDS.team}>{c.team.title}</SubHeading>
             </div>
             {(c.team.story || c.team.composition) && (
@@ -371,12 +456,12 @@ const About = () => {
         </div>
       </section>
 
-      {/* 5. Preguntes freqüents (2 columnes editorials, compactes i clau per a SEO) */}
+      {/* 6. Preguntes freqüents (2 columnes editorials, compactes i clau per a SEO) */}
       <section className="py-20 md:py-24 bg-background border-t border-border/60">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-4 lg:sticky lg:top-28">
-              <SectionTag index="05" label={t('nav.faq')} />
+              <SectionTag index="06" label={t('nav.faq')} />
               <SubHeading id={IDS.faq}>{c.faq.title}</SubHeading>
             </div>
             <div className="lg:col-span-8 space-y-3">

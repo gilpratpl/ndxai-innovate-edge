@@ -392,6 +392,16 @@ export function renderLlmsTxt(locales: Locales): string {
         `- [${s.title}](${pageUrl('en', { kind: 'service', id: s.id as ServiceId })}): ${s.text.replace(/\n/g, ' ')}`,
     ),
     '',
+    ...(c.cases
+      ? [
+          `## ${c.cases.title}`,
+          '',
+          ...c.cases.items.map(
+            (cs) => `- **${cs.title}** (${cs.sector}): ${cs.solution} ${cs.outcome}`,
+          ),
+          '',
+        ]
+      : []),
     `## ${c.different.title}`,
     '',
     ...c.different.items.map((d) => `- **${d.title}**: ${d.text}`),
