@@ -108,7 +108,7 @@ const ChatBotWithBackend = () => {
           type="button"
           onClick={() => setIsOpen(true)}
           aria-label={t('chatbot.title')}
-          className="group fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 flex items-center gap-3 rounded-full p-1.5 sm:pr-5 bg-slate-950/95 text-white border border-cyan-400/40 shadow-[0_12px_36px_-8px_rgba(37,99,235,0.55)] backdrop-blur-xl transition-all duration-300 hover:scale-[1.04] hover:border-cyan-300/80 hover:shadow-[0_16px_42px_-6px_rgba(6,182,212,0.6)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400"
+          className="group fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 flex items-center gap-3 rounded-full p-1.5 sm:pr-5 bg-card/95 dark:bg-slate-950/95 text-foreground dark:text-white border border-primary/35 dark:border-cyan-400/40 shadow-[0_12px_36px_-8px_rgba(37,99,235,0.35)] dark:shadow-[0_12px_36px_-8px_rgba(37,99,235,0.55)] backdrop-blur-xl transition-all duration-300 hover:scale-[1.04] hover:border-primary dark:hover:border-cyan-300/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
           <span className="relative flex h-12 w-12 items-center justify-center rounded-full bg-gradient-primary p-[2px] shadow-inner">
             <span className="flex h-full w-full items-center justify-center rounded-full bg-white overflow-hidden">
@@ -119,17 +119,17 @@ const ChatBotWithBackend = () => {
               />
             </span>
             <span
-              className="absolute -top-0.5 -right-0.5 h-3.5 w-3.5 rounded-full bg-emerald-400 ring-2 ring-slate-950"
+              className="absolute -top-0.5 -right-0.5 h-3.5 w-3.5 rounded-full bg-emerald-400 ring-2 ring-card dark:ring-slate-950"
               aria-hidden="true"
             />
           </span>
 
           <span className="hidden sm:flex flex-col items-start text-left pr-0.5">
-            <span className="inline-flex items-center gap-1.5 text-sm font-display font-semibold tracking-tight text-white">
-              <Sparkles className="h-3.5 w-3.5 text-cyan-300" aria-hidden="true" />
+            <span className="inline-flex items-center gap-1.5 text-sm font-display font-semibold tracking-tight text-foreground dark:text-white">
+              <Sparkles className="h-3.5 w-3.5 text-primary dark:text-cyan-300" aria-hidden="true" />
               {t('chatbot.launcher')}
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-wider text-cyan-300/90">
+            <span className="font-mono text-[10px] uppercase tracking-wider text-primary dark:text-cyan-300/90">
               {t('chatbot.subtitle')}
             </span>
           </span>

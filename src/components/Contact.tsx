@@ -136,30 +136,30 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="py-20 md:py-28 bg-slate-950 text-slate-50 relative overflow-hidden"
+      className="py-20 md:py-28 bg-slate-100/80 dark:bg-slate-950 text-foreground dark:text-slate-50 border-t border-border/70 dark:border-slate-800/80 relative overflow-hidden"
     >
-      <div className="absolute inset-0 bg-grid-dark opacity-70" aria-hidden="true" />
+      <div className="absolute inset-0 bg-grid-industrial dark:bg-grid-dark opacity-70" aria-hidden="true" />
       <div
-        className="pointer-events-none absolute top-0 left-1/3 h-80 w-80 rounded-full bg-primary/15 blur-[120px]"
+        className="pointer-events-none absolute top-0 left-1/3 h-80 w-80 rounded-full bg-primary/10 dark:bg-primary/15 blur-[120px]"
         aria-hidden="true"
       />
 
       <div className="container mx-auto px-4 max-w-6xl relative z-10">
         <div className="max-w-2xl mb-12">
-          <span className="inline-block font-mono text-xs uppercase tracking-widest text-cyan-300 mb-3">
+          <span className="inline-block font-mono text-xs uppercase tracking-widest text-primary dark:text-cyan-300 mb-3">
             {booking.eyebrow}
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-white mb-4">
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-foreground dark:text-white mb-4">
             {t('contact.title')}
           </h2>
-          <p className="text-lg text-slate-300 leading-relaxed">
+          <p className="text-lg text-muted-foreground dark:text-slate-300 leading-relaxed">
             {t('contact.subtitle')}
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left column: Booking / Demo request form + Calendly trigger */}
-          <div className="lg:col-span-7 rounded-2xl border border-slate-800 bg-card text-card-foreground p-6 sm:p-8 shadow-2xl">
+          <div className="lg:col-span-7 rounded-2xl border border-border/90 dark:border-slate-800 bg-card text-card-foreground p-6 sm:p-8 shadow-xl shadow-slate-900/5 dark:shadow-2xl">
             {/* Top scheduling bar (Calendly when configured, or direct meeting proposal to smaso@ndxai.eu) */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl border border-primary/25 bg-primary/5 p-4 mb-6">
               <div className="flex items-start gap-3">
@@ -329,7 +329,7 @@ const Contact = () => {
 
           {/* Right column: Direct NAP channels (preserved for SEO consistency) */}
           <div className="lg:col-span-5 space-y-4">
-            <h3 className="font-mono text-xs uppercase tracking-widest text-slate-400 px-1">
+            <h3 className="font-mono text-xs uppercase tracking-widest text-muted-foreground dark:text-slate-400 px-1">
               {t('contact.directTitle')}
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
@@ -341,21 +341,21 @@ const Contact = () => {
                     href={method.link}
                     target={method.link.startsWith('http') ? '_blank' : undefined}
                     rel={method.link.startsWith('http') ? 'noopener noreferrer' : undefined}
-                    className="group flex items-center gap-4 p-4 rounded-2xl border border-slate-800 bg-slate-900/75 hover:border-cyan-400/40 hover:bg-slate-900 transition-all duration-300"
+                    className="group flex items-center gap-4 p-4 rounded-2xl border border-border/80 dark:border-slate-800 bg-card dark:bg-slate-900/75 hover:border-primary/50 dark:hover:border-cyan-400/40 hover:shadow-md dark:hover:bg-slate-900 transition-all duration-300"
                   >
                     <div className="h-12 w-12 shrink-0 rounded-xl bg-gradient-primary flex items-center justify-center shadow-lg shadow-primary/20 group-hover:scale-105 transition-transform">
                       <Icon className="h-5 w-5 text-primary-foreground" aria-hidden="true" />
                     </div>
                     <div className="min-w-0 flex-1">
-                      <p className="text-xs font-mono uppercase tracking-wider text-slate-400">
+                      <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground dark:text-slate-400">
                         {method.title}
                       </p>
-                      <p className="text-sm sm:text-base font-semibold text-white group-hover:text-cyan-300 transition-colors truncate">
+                      <p className="text-sm sm:text-base font-semibold text-foreground dark:text-white group-hover:text-primary dark:group-hover:text-cyan-300 transition-colors truncate">
                         {method.value}
                       </p>
-                      <p className="text-xs text-slate-400 truncate">{method.description}</p>
+                      <p className="text-xs text-muted-foreground dark:text-slate-400 truncate">{method.description}</p>
                     </div>
-                    <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-500 group-hover:text-cyan-300 transition-colors" aria-hidden="true" />
+                    <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground dark:text-slate-500 group-hover:text-primary dark:group-hover:text-cyan-300 transition-colors" aria-hidden="true" />
                   </a>
                 );
               })}

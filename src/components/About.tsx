@@ -64,26 +64,28 @@ const ServiceCard = ({
       href={href}
       className="group flex flex-col overflow-hidden rounded-2xl border border-border/80 bg-card transition-all duration-300 hover:border-primary/60 hover:shadow-xl hover:-translate-y-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
     >
-      {/* Visual tècnic SVG propi */}
-      <div className="relative bg-slate-950 px-4 pt-4 pb-3 border-b border-border/60 overflow-hidden">
-        <div className="absolute inset-0 bg-grid-dark opacity-60" aria-hidden="true" />
-        <div className="relative flex items-center justify-between mb-1">
-          <div className="flex items-center gap-2">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-primary shadow-md shadow-primary/25">
-              <Icon className="h-4 w-4 text-primary-foreground" aria-hidden="true" />
-            </span>
-            <span className="font-mono text-[11px] text-slate-400">
-              SYS-{String(index + 1).padStart(2, '0')}
-            </span>
+      {/* Visual tècnic SVG propi (pantalla integrada en marc net) */}
+      <div className="p-3 pb-0">
+        <div className="relative rounded-xl bg-slate-900 dark:bg-slate-950 px-3.5 pt-3.5 pb-2.5 border border-slate-800/80 overflow-hidden">
+          <div className="absolute inset-0 bg-grid-dark opacity-60" aria-hidden="true" />
+          <div className="relative flex items-center justify-between mb-1">
+            <div className="flex items-center gap-2">
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-primary shadow-md shadow-primary/25">
+                <Icon className="h-4 w-4 text-primary-foreground" aria-hidden="true" />
+              </span>
+              <span className="font-mono text-[11px] text-slate-400">
+                SYS-{String(index + 1).padStart(2, '0')}
+              </span>
+            </div>
+            {item.tag && (
+              <span className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-2.5 py-0.5 font-mono text-[10px] text-cyan-300">
+                {item.tag}
+              </span>
+            )}
           </div>
-          {item.tag && (
-            <span className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-2.5 py-0.5 font-mono text-[10px] text-cyan-300">
-              {item.tag}
-            </span>
-          )}
-        </div>
-        <div className="relative text-slate-200 transition-transform duration-500 group-hover:scale-[1.03]">
-          <ServiceVisual id={item.id} className="h-28 w-full" />
+          <div className="relative text-slate-200 transition-transform duration-500 group-hover:scale-[1.03]">
+            <ServiceVisual id={item.id} className="h-28 w-full" />
+          </div>
         </div>
       </div>
 
@@ -230,10 +232,10 @@ const About = () => {
         </section>
       )}
 
-      {/* 3. Sectors interactius + 4 pilars diferencials (un únic bloc fosc compacte i dinàmic) */}
-      <section id="about" className="scroll-mt-20 py-20 md:py-28 bg-slate-950 text-slate-50 relative overflow-hidden">
-        <div className="absolute inset-0 bg-grid-dark opacity-70" aria-hidden="true" />
-        <div className="pointer-events-none absolute -right-24 top-1/4 h-96 w-96 rounded-full bg-primary/15 blur-[120px]" aria-hidden="true" />
+      {/* 3. Sectors interactius + 4 pilars diferencials (adaptatiu clar/fosc) */}
+      <section id="about" className="scroll-mt-20 py-20 md:py-28 bg-slate-100/80 dark:bg-slate-950 text-foreground dark:text-slate-50 border-y border-border/70 dark:border-slate-800/80 relative overflow-hidden">
+        <div className="absolute inset-0 bg-grid-industrial dark:bg-grid-dark opacity-70" aria-hidden="true" />
+        <div className="pointer-events-none absolute -right-24 top-1/4 h-96 w-96 rounded-full bg-primary/10 dark:bg-primary/15 blur-[120px]" aria-hidden="true" />
 
         <div className="container mx-auto px-4 max-w-6xl relative z-10 space-y-16">
           {/* Interactive Sector Explorer */}
@@ -242,8 +244,8 @@ const About = () => {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
                 <div className="lg:col-span-5 space-y-5">
                   <div>
-                    <SectionTag index="03" label={sectors.eyebrow} dark />
-                    <SubHeading id={IDS.who} className="text-white">
+                    <SectionTag index="03" label={sectors.eyebrow} />
+                    <SubHeading id={IDS.who} className="text-foreground dark:text-white">
                       {sectors.title}
                     </SubHeading>
                   </div>
@@ -262,7 +264,7 @@ const About = () => {
                           className={`rounded-xl px-4 py-3 text-left text-sm font-medium transition-all border ${
                             selected
                               ? 'bg-gradient-primary text-white border-transparent shadow-lg shadow-primary/25'
-                              : 'bg-slate-900/70 text-slate-300 border-slate-800 hover:border-cyan-400/40 hover:text-white'
+                              : 'bg-card dark:bg-slate-900/70 text-foreground/80 dark:text-slate-300 border-border dark:border-slate-800 hover:border-primary/50 dark:hover:border-cyan-400/40 hover:text-foreground dark:hover:text-white'
                           }`}
                         >
                           {sec.tab}
@@ -273,33 +275,33 @@ const About = () => {
                 </div>
 
                 {/* Active sector detail card */}
-                <div className="lg:col-span-7 rounded-2xl border border-slate-800 bg-slate-900/80 p-6 sm:p-8 backdrop-blur-sm space-y-5">
+                <div className="lg:col-span-7 rounded-2xl border border-border/90 dark:border-slate-800 bg-card dark:bg-slate-900/80 p-6 sm:p-8 shadow-lg shadow-slate-900/5 dark:shadow-none backdrop-blur-sm space-y-5">
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <h3 className="text-xl sm:text-2xl font-bold text-white">
+                    <h3 className="text-xl sm:text-2xl font-bold text-foreground dark:text-white">
                       {activeSector.title}
                     </h3>
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 dark:border-emerald-400/30 bg-emerald-500/10 dark:bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-700 dark:text-emerald-300">
                       <Zap className="h-3.5 w-3.5" aria-hidden="true" />
                       {activeSector.metric}
                     </span>
                   </div>
 
                   <div className="grid sm:grid-cols-2 gap-4">
-                    <div className="rounded-xl border border-slate-800/90 bg-slate-950/60 p-4">
-                      <span className="block font-mono text-[10px] uppercase tracking-widest text-slate-400 mb-1.5">
+                    <div className="rounded-xl border border-border/80 dark:border-slate-800/90 bg-muted/40 dark:bg-slate-950/60 p-4">
+                      <span className="block font-mono text-[10px] uppercase tracking-widest text-muted-foreground dark:text-slate-400 mb-1.5">
                         {sectors.painLabel ?? 'Challenge'}
                       </span>
-                      <p className="text-sm text-slate-300 leading-relaxed">{activeSector.pain}</p>
+                      <p className="text-sm text-muted-foreground dark:text-slate-300 leading-relaxed">{activeSector.pain}</p>
                     </div>
-                    <div className="rounded-xl border border-cyan-500/25 bg-cyan-500/5 p-4">
-                      <span className="block font-mono text-[10px] uppercase tracking-widest text-cyan-300 mb-1.5">
+                    <div className="rounded-xl border border-primary/25 dark:border-cyan-500/25 bg-primary/5 dark:bg-cyan-500/5 p-4">
+                      <span className="block font-mono text-[10px] uppercase tracking-widest text-primary dark:text-cyan-300 mb-1.5">
                         {sectors.solutionLabel ?? 'NDXai'}
                       </span>
-                      <p className="text-sm text-slate-200 leading-relaxed">{activeSector.solution}</p>
+                      <p className="text-sm text-foreground dark:text-slate-200 leading-relaxed">{activeSector.solution}</p>
                     </div>
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-slate-800">
+                  <div className="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-border/80 dark:border-slate-800">
                     <div className="flex flex-wrap gap-2">
                       {activeSector.services.map((sid) => {
                         const srv = serviceMap[sid];
@@ -308,7 +310,7 @@ const About = () => {
                           <a
                             key={sid}
                             href={pagePath(currentLang, { kind: 'service', id: sid as ServiceId })}
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-950/70 px-3 py-1.5 text-xs font-medium text-cyan-300 hover:border-cyan-400 transition-colors"
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-border dark:border-slate-700 bg-muted/50 dark:bg-slate-950/70 px-3 py-1.5 text-xs font-medium text-primary dark:text-cyan-300 hover:border-primary dark:hover:border-cyan-400 transition-colors"
                           >
                             <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                             {srv.title}
@@ -334,19 +336,19 @@ const About = () => {
           )}
 
           {/* 4 sharp differentiator pillars */}
-          <div className="pt-12 border-t border-slate-800/80">
-            <h2 id={IDS.different} className="scroll-mt-28 font-mono text-xs uppercase tracking-widest text-cyan-300 mb-6">
+          <div className="pt-12 border-t border-border/80 dark:border-slate-800/80">
+            <h2 id={IDS.different} className="scroll-mt-28 font-mono text-xs uppercase tracking-widest text-primary dark:text-cyan-300 mb-6">
               {c.different.title}
             </h2>
             <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {c.different.items.map((d, i) => (
                 <Reveal key={d.title} delayMs={i * 60}>
-                  <li className="h-full rounded-2xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-cyan-400/40">
+                  <li className="h-full rounded-2xl border border-border/80 dark:border-slate-800 bg-card dark:bg-slate-900/60 p-5 shadow-sm dark:shadow-none transition-colors hover:border-primary/50 dark:hover:border-cyan-400/40">
                     <span className="block font-mono text-lg font-bold bg-gradient-primary bg-clip-text text-transparent mb-3">
                       0{i + 1}
                     </span>
-                    <h3 className="text-base font-bold text-white mb-1.5">{d.title}</h3>
-                    <p className="text-sm text-slate-300 leading-relaxed">{d.text}</p>
+                    <h3 className="text-base font-bold text-foreground dark:text-white mb-1.5">{d.title}</h3>
+                    <p className="text-sm text-muted-foreground dark:text-slate-300 leading-relaxed">{d.text}</p>
                   </li>
                 </Reveal>
               ))}
