@@ -17,6 +17,12 @@
 - [Advanced analytics](https://www.ndxai.eu/en/advanced-analytics/): We turn your company's data into a competitive advantage through Artificial Intelligence and Machine Learning techniques. We create models that forecast sales, optimize inventory management, segment customers, or define dynamic pricing. This enables better-informed decision-making and improves business efficiency. For example, a retailer can adjust promotions based on predicted demand, or a logistics company can optimize delivery routes.
 - [Intelligent automation](https://www.ndxai.eu/en/intelligent-automation/): We implement AI systems that automate repetitive and administrative processes, reducing errors and freeing up valuable time for your team. This allows staff to focus on higher-value strategic tasks such as innovation or customer relations. For instance, automating invoice management or order processing can drastically reduce response times and increase productivity.
 
+## Examples of projects in production and pilot
+
+- **AI-driven energy optimization system** (Industrial HVAC & Air Handling): Predictive thermal model and MPC optimizer on AWS combining hourly weather forecasts and electricity tariffs every 15 minutes, validated in shadow mode under strict comfort bounds. Automated load shifting into off-peak tariff periods, peak demand control, and transparent explainability without compromising comfort.
+- **Explainable anomaly detection on live telemetry** (Connected Industrial Machinery (IoT)): Automated time-series cleaning pipeline and per-machine Isolation Forest models with persistence rules and SHAP explainability pinpointing drifting sensors. Clean, prioritized alerts for maintenance teams—eliminating false positives and separating normal regime changes from real faults.
+- **Automated inspection & ERP-integrated forecasting** (Food Manufacturing & Distribution): Inline computer vision models for defect detection paired with demand forecasting models connected directly into ERP workflows. Full batch traceability, fewer customer rejects, and tighter weekly purchasing and production planning.
+
 ## Why work with NDXai
 
 - **On-site from Vic & Barcelona**: We visit your plant, talk directly with operators, and understand the process first-hand—no sales layers.
