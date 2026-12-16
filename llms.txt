@@ -8,7 +8,7 @@
 - [Català](https://www.ndxai.eu/ca/): NDXai | Consultora d'IA per a la indústria a Vic (Barcelona)
 - [English](https://www.ndxai.eu/en/): NDXai | AI consultancy for manufacturing in Vic, Barcelona
 
-## What NDXai does
+## Custom AI solutions built for operations
 
 - [Predictive maintenance](https://www.ndxai.eu/en/predictive-maintenance/): Every breakdown stop is an irrecoverable loss of time and resources. Using systems based on historical data and AI models, we anticipate failures before they occur, allowing technical interventions to be planned in advance. This reduces maintenance costs and prevents unexpected production interruptions. For example, in an industrial plant, the system can detect abnormal patterns in a motor's vibration or a pump's temperature, alerting the technical team before a serious failure happens.
 - [Computer vision](https://www.ndxai.eu/en/computer-vision/): Computer vision models inspect products with precision beyond human capability. Through deep neural networks, we detect microscopic defects or irregularities in production lines, ensuring consistent quality standards and reducing product rejection. This is especially useful in sectors such as pharmaceuticals or food processing, where automatic defect detection can prevent defective batches and improve product traceability.
@@ -17,13 +17,12 @@
 - [Advanced analytics](https://www.ndxai.eu/en/advanced-analytics/): We turn your company's data into a competitive advantage through Artificial Intelligence and Machine Learning techniques. We create models that forecast sales, optimize inventory management, segment customers, or define dynamic pricing. This enables better-informed decision-making and improves business efficiency. For example, a retailer can adjust promotions based on predicted demand, or a logistics company can optimize delivery routes.
 - [Intelligent automation](https://www.ndxai.eu/en/intelligent-automation/): We implement AI systems that automate repetitive and administrative processes, reducing errors and freeing up valuable time for your team. This allows staff to focus on higher-value strategic tasks such as innovation or customer relations. For instance, automating invoice management or order processing can drastically reduce response times and increase productivity.
 
-## What makes NDXai different
+## Why work with NDXai
 
-- **A local team in Vic that works on site**: We are based in Vic (Osona) and can visit the plant, talk to operators and see the process in person. Clients deal directly with the people who build the solution, with no sales layer in between.
-- **Five complementary profiles in one team**: We combine business analysis, data science, data engineering, full-stack development with IoT, and cloud architecture and cybersecurity. One team covers the whole project, from the data to production.
-- **Custom AI, not off-the-shelf products**: Every model is trained on each client's own data and process, instead of forcing the problem to fit a generic tool. The solution adapts to the plant, not the other way round.
-- **Focused on industry**: We work on shop-floor problems: breakdowns, quality, processes and production data. We speak the language of maintenance, quality and operations, not just technology.
-- **Security and cloud by design**: The team has experience with AWS AI services and cloud security in large-scale deployments across Europe and the Americas. Industrial data is handled with cybersecurity in mind from day one.
+- **On-site from Vic & Barcelona**: We visit your plant, talk directly with operators, and understand the process first-hand—no sales layers.
+- **End-to-end multidisciplinary team**: Business analysis, data science and engineering, full-stack IoT, cloud, and cybersecurity under one roof.
+- **100% custom AI**: Every model is built around your own data and workflows: technology adapts to the plant, never the reverse.
+- **Cloud & security from day one**: Production-grade architecture with large-scale AWS cloud security experience protecting industrial data.
 
 ## The team behind NDXai
 
