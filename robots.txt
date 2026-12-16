@@ -4,6 +4,18 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 User-agent: Twitterbot
 Allow: /
 
@@ -13,5 +25,5 @@ Allow: /
 User-agent: *
 Allow: /
 
-# Sitemap para SEO
+# Sitemap & AI discovery
 Sitemap: https://www.ndxai.eu/sitemap.xml

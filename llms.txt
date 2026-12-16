@@ -71,9 +71,12 @@ It depends on the scope and the data available. After the first conversation we 
 
 Catalan, Spanish and English. Meetings and project documentation can be in any of the three.
 
-## Contact
+## Contact & Booking
 
-- Email: info@ndxai.eu
+- Book a 30-minute consultation (Calendly): https://calendly.com/smaso-ndxai
+- Demos & proposals: smaso@ndxai.eu
+- General email: info@ndxai.eu
 - Phone: +34 651 590 000
+- Tax ID (NIF): B23958945
 - Address: Carrer Assemblea de Catalunya 9, 08500 Vic (Barcelona), Spain
 - LinkedIn: https://www.linkedin.com/company/neural-dynamics-ai
