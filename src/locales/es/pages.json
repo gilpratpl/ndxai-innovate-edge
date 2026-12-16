@@ -20,7 +20,7 @@
   "services": {
     "predictive": {
       "seoTitle": "Mantenimiento predictivo con IA para la industria | NDXai",
-      "seoDescription": "Anticipa averías con modelos de IA entrenados con los datos de tus máquinas. Mantenimiento predictivo a medida para plantas industriales, desde Vic (Barcelona).",
+      "seoDescription": "Anticipa averías con IA entrenada con los datos de tus máquinas. Mantenimiento predictivo a medida para industria desde Vic (Barcelona).",
       "h1": "Mantenimiento predictivo con IA para la industria",
       "problems": [
         "Paradas no planificadas que detienen la línea y retrasan pedidos.",
@@ -172,7 +172,7 @@
     },
     "analytics": {
       "seoTitle": "Analítica avanzada y machine learning | NDXai",
-      "seoDescription": "Previsión de demanda y ventas, optimización de inventario, segmentación de clientes y precios dinámicos con modelos de machine learning entrenados con tus datos.",
+      "seoDescription": "Previsión de demanda y ventas, optimización de stock, segmentación y precios dinámicos con machine learning entrenado con tus datos.",
       "h1": "Analítica avanzada y machine learning para decidir con datos",
       "problems": [
         "Previsiones de ventas o de demanda hechas a ojo o con hojas de cálculo.",

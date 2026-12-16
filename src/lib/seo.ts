@@ -24,9 +24,11 @@ export const ORG = {
   name: 'NDXai',
   legalName: 'Neural Dynamics AI S.L.',
   // Dades de l'avís legal (LSSI art. 10). Mentre siguin buides no es mostren.
-  taxId: '', // NIF
+  taxId: 'B23958945', // NIF
   registry: '', // dades d'inscripció al Registre Mercantil
   email: 'info@ndxai.eu',
+  proposalEmail: 'smaso@ndxai.eu',
+  calendlyUrl: 'https://calendly.com/smaso-ndxai',
   phone: '+34651590000',
   phoneDisplay: '+34 651 590 000',
   street: 'Carrer Assemblea de Catalunya 9',

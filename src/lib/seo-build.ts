@@ -38,6 +38,8 @@ const ORG_ID = `${SITE_URL}/#organization`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 
 const AREA_SERVED = [
+  { '@type': 'AdministrativeArea', name: 'Osona' },
+  { '@type': 'AdministrativeArea', name: 'Barcelona' },
   { '@type': 'AdministrativeArea', name: 'Catalunya' },
   { '@type': 'Country', name: 'España' },
 ];
@@ -127,6 +129,7 @@ const orgNode = (lang: Lang, loc: Locale) => {
       ...(m.linkedin ? { sameAs: [m.linkedin] } : {}),
     })),
     ...(founded ? { foundingDate: founded } : {}),
+    ...(ORG.taxId ? { taxID: ORG.taxId } : {}),
     numberOfEmployees: { '@type': 'QuantitativeValue', value: c.team.members.length },
     contactPoint: {
       '@type': 'ContactPoint',
@@ -135,6 +138,18 @@ const orgNode = (lang: Lang, loc: Locale) => {
       telephone: ORG.phone,
       availableLanguage: ['ca', 'es', 'en'],
       areaServed: 'ES',
+    },
+    potentialAction: {
+      '@type': 'ReserveAction',
+      name: 'Schedule a 30-min AI consultation',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: ORG.calendlyUrl,
+        actionPlatform: [
+          'http://schema.org/DesktopWebPlatform',
+          'http://schema.org/MobileWebPlatform',
+        ],
+      },
     },
     sameAs: [ORG.linkedin],
   };
@@ -219,10 +234,14 @@ export function renderHead(lang: Lang, page: PageRef, locales: Locales): string 
   const loc = locales[lang];
   const url = pageUrl(lang, page);
   const { title, description } = pageMeta(loc, page);
+  const robotsContent =
+    page.kind === 'legal'
+      ? 'noindex, follow'
+      : 'index, follow, max-image-preview:large, max-snippet:-1';
   const tags = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
-    `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />`,
+    `<meta name="robots" content="${robotsContent}" />`,
     `<link rel="canonical" href="${url}" />`,
     ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${pageUrl(l, page)}" />`),
     `<link rel="alternate" hreflang="x-default" href="${pageUrl(DEFAULT_LANG, page)}" />`,
@@ -335,7 +354,9 @@ export function localizeHtml(template: string, lang: Lang, page: PageRef, locale
 }
 
 export function renderSitemap(lastmod: string): string {
-  const urls = ALL_PAGES.flatMap((page) => {
+  // Excloem les pàgines legals (noindex) per concentrar el sitemap en les URLs comercials
+  const urls = ALL_PAGES.filter((page) => page.kind !== 'legal')
+    .flatMap((page) => {
     const alternates = [
       ...LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${pageUrl(l, page)}" />`),
       `    <xhtml:link rel="alternate" hreflang="x-default" href="${pageUrl(DEFAULT_LANG, page)}" />`,
@@ -386,10 +407,13 @@ export function renderLlmsTxt(locales: Locales): string {
     `## ${c.faq.title}`,
     '',
     ...c.faq.items.flatMap((f) => [`### ${f.q}`, '', f.a, '']),
-    '## Contact',
+    '## Contact & Booking',
     '',
-    `- Email: ${ORG.email}`,
+    `- Book a 30-minute consultation (Calendly): ${ORG.calendlyUrl}`,
+    `- Demos & proposals: ${ORG.proposalEmail}`,
+    `- General email: ${ORG.email}`,
     `- Phone: ${ORG.phoneDisplay}`,
+    `- Tax ID (NIF): ${ORG.taxId}`,
     `- Address: ${ORG.street}, ${ORG.postalCode} ${ORG.locality} (${ORG.region}), Spain`,
     `- LinkedIn: ${ORG.linkedin}`,
     '',
